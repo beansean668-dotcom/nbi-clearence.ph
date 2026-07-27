@@ -1,0 +1,3426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111827">
+    <meta name="description" content="Complete NBI Clearance Online Guide. Learn about registration, appointments, renewals, requirements, and processing steps for Philippine National Bureau of Investigation clearance.">
+    <meta name="keywords" content="NBI Clearance, Online Registration, NBI Appointment, Clearance Renewal, Philippines">
+    <meta name="author" content="NBI Clearance Portal">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="NBI Clearance Online">
+    <meta property="og:locale" content="en_PH">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@NBIClearanceOnline">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://nbi-clearance-online.com.ph/">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23111827' width='100' height='100'/><text x='50' y='65' font-size='60' font-weight='bold' text-anchor='middle' fill='%23fff'>N</text></svg>">
+    
+    <title>NBI Clearance Online | Complete Registration & Appointment Guide</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #111827;
+            --secondary: #FFFFFF;
+            --accent: #374151;
+            --background: #F9FAFB;
+            --card: #FFFFFF;
+            --heading: #0F172A;
+            --paragraph: #475569;
+            --border: rgba(17,24,39,.12);
+            --shadow: 0 10px 40px rgba(0,0,0,0.1);
+            --glow: 0 0 30px rgba(0,0,0,0.15);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: var(--background);
+            color: var(--paragraph);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        @keyframes glow {
+            0%, 100% {
+                box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            }
+            50% {
+                box-shadow: 0 0 40px rgba(0,0,0,0.2);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.7;
+            }
+        }
+
+        @keyframes spin {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes counter {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        /* Loader */
+        .loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            animation: fadeIn 0.3s ease-out;
+        }
+
+        .loader.hidden {
+            animation: fadeIn 0.3s ease-out reverse;
+            pointer-events: none;
+            opacity: 0;
+        }
+
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 4px solid var(--border);
+            border-top: 4px solid var(--primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            animation: slideDown 0.5s ease-out;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-100%);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo:hover {
+            color: var(--accent);
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--secondary);
+            font-weight: 800;
+            font-size: 1.2rem;
+        }
+
+        nav {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        nav a {
+            color: var(--paragraph);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: var(--secondary);
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .nav-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(8px, 8px);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(7px, -7px);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: var(--secondary);
+            padding: 100px 2rem;
+            position: relative;
+            overflow: hidden;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255,255,255,0.1), transparent);
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -20%;
+            left: -10%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255,255,255,0.05), transparent);
+            border-radius: 50%;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            animation: slideUp 0.8s ease-out 0.1s both;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            animation: slideUp 0.8s ease-out 0.2s both;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            animation: slideUp 0.8s ease-out 0.3s both;
+        }
+
+        .btn-primary, .btn-secondary {
+            padding: 1rem 2rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: var(--secondary);
+            color: var(--primary);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--secondary);
+            border: 2px solid var(--secondary);
+        }
+
+        .btn-secondary:hover {
+            background: var(--secondary);
+            color: var(--primary);
+        }
+
+        .hero-image {
+            position: relative;
+            animation: slideRight 0.8s ease-out 0.2s both;
+        }
+
+        .hero-image svg {
+            width: 100%;
+            height: auto;
+            filter: drop-shadow(0 10px 40px rgba(0,0,0,0.2));
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Sections */
+        .section {
+            padding: 80px 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--heading);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .section-title p {
+            font-size: 1.1rem;
+            color: var(--paragraph);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Cards Grid */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+            animation: slideUp 0.6s ease-out both;
+        }
+
+        .card:nth-child(2) {
+            animation-delay: 0.1s;
+        }
+
+        .card:nth-child(3) {
+            animation-delay: 0.2s;
+        }
+
+        .card:nth-child(4) {
+            animation-delay: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow);
+            border-color: var(--accent);
+        }
+
+        .card-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--secondary);
+        }
+
+        .card-title {
+            font-size: 1.3rem;
+            color: var(--heading);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .card-text {
+            color: var(--paragraph);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .card-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .card-link:hover {
+            color: var(--accent);
+            transform: translateX(5px);
+        }
+
+        /* Glassmorphism */
+        .glass {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+        }
+
+        /* FAQ Section */
+        .faq-item {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            box-shadow: var(--shadow);
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--background);
+            font-weight: 600;
+            color: var(--heading);
+            transition: all 0.3s ease;
+            user-select: none;
+        }
+
+        .faq-question:hover {
+            background: var(--accent);
+            color: var(--secondary);
+        }
+
+        .faq-toggle {
+            transition: transform 0.3s ease;
+            font-size: 1.5rem;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            padding: 0 1.5rem;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            color: var(--paragraph);
+        }
+
+        .faq-item.active .faq-answer {
+            padding: 0 1.5rem 1.5rem;
+            max-height: 1000px;
+        }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+            background: var(--card);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: var(--secondary);
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background: var(--background);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: var(--secondary);
+            padding: 60px 2rem 20px;
+            margin-top: 80px;
+            animation: slideUp 0.8s ease-out;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: var(--secondary);
+            transform: translateX(5px);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 2rem;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+        }
+
+        /* Floating CTA */
+        .floating-cta {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            animation: float 3s ease-in-out infinite;
+            transition: all 0.3s ease;
+            z-index: 500;
+            color: var(--secondary);
+            font-size: 1.5rem;
+        }
+
+        .floating-cta:hover {
+            transform: scale(1.15);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        /* Back to top */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 100px;
+            width: 50px;
+            height: 50px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: var(--secondary);
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.3s ease;
+            z-index: 499;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        .back-to-top:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-container {
+                padding: 1rem;
+            }
+
+            nav {
+                display: none;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                right: 0;
+                flex-direction: column;
+                background: var(--secondary);
+                padding: 2rem;
+                border-bottom: 1px solid var(--border);
+                gap: 1rem;
+            }
+
+            nav.active {
+                display: flex;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .hero-container {
+                grid-template-columns: 1fr;
+                padding: 0 1rem;
+            }
+
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .hero-content p {
+                font-size: 1rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .section {
+                padding: 40px 1rem;
+            }
+
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+
+            .cards-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+
+            .hero {
+                padding: 50px 1rem;
+            }
+
+            .floating-cta {
+                bottom: 20px;
+                right: 20px;
+                width: 50px;
+                height: 50px;
+                font-size: 1.2rem;
+            }
+
+            .back-to-top {
+                bottom: 20px;
+                right: 80px;
+                width: 45px;
+                height: 45px;
+            }
+
+            footer {
+                padding: 40px 1rem 15px;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+        }
+
+        /* Page Styles */
+        .page {
+            display: none;
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        .content-section {
+            background: var(--card);
+            border-radius: 10px;
+            padding: 2rem;
+            margin: 2rem 0;
+            border: 1px solid var(--border);
+        }
+
+        .content-section h3 {
+            color: var(--heading);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .content-section:first-child h3 {
+            margin-top: 0;
+        }
+
+        .content-section p {
+            color: var(--paragraph);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .content-section ul, .content-section ol {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+            color: var(--paragraph);
+            line-height: 1.8;
+        }
+
+        .content-section li {
+            margin-bottom: 0.5rem;
+        }
+
+        .breadcrumb {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+            font-size: 0.9rem;
+            color: var(--paragraph);
+        }
+
+        .breadcrumb span {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .breadcrumb span:hover {
+            color: var(--primary);
+        }
+
+        .breadcrumb span.separator {
+            cursor: default;
+        }
+
+        .breadcrumb span.separator:hover {
+            color: var(--paragraph);
+        }
+
+        /* Disclaimer */
+        .disclaimer {
+            background: rgba(244, 63, 94, 0.05);
+            border-left: 4px solid #f43f5e;
+            padding: 1.5rem;
+            border-radius: 6px;
+            margin: 2rem 0;
+            font-size: 0.9rem;
+            color: var(--paragraph);
+            line-height: 1.8;
+        }
+
+        /* Statistics */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .stat-box {
+            text-align: center;
+            padding: 2rem;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .stat-box:hover {
+            box-shadow: var(--shadow);
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            animation: counter 0.6s ease-out;
+        }
+
+        .stat-label {
+            color: var(--paragraph);
+            font-weight: 500;
+        }
+
+        /* Process Timeline */
+        .timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--primary), var(--accent));
+        }
+
+        .timeline-item {
+            margin-bottom: 3rem;
+            width: 45%;
+        }
+
+        .timeline-item:nth-child(odd) {
+            margin-left: 0;
+            text-align: right;
+            padding-right: 4rem;
+        }
+
+        .timeline-item:nth-child(even) {
+            margin-left: 55%;
+            padding-left: 4rem;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 12px;
+            height: 12px;
+            background: var(--primary);
+            border: 3px solid var(--secondary);
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px var(--primary);
+        }
+
+        .timeline-item:nth-child(odd)::before {
+            right: -4rem;
+            left: auto;
+            transform: none;
+        }
+
+        .timeline-item:nth-child(even)::before {
+            left: -4rem;
+        }
+
+        .timeline-content {
+            background: var(--card);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            transition: all 0.3s ease;
+        }
+
+        .timeline-content:hover {
+            box-shadow: var(--shadow);
+        }
+
+        .timeline-title {
+            font-weight: 600;
+            color: var(--heading);
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-text {
+            color: var(--paragraph);
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 768px) {
+            .timeline::before {
+                left: 0;
+            }
+
+            .timeline-item {
+                width: 100%;
+                margin-left: 0 !important;
+                padding-right: 0 !important;
+                padding-left: 2rem !important;
+                text-align: left !important;
+            }
+
+            .timeline-item::before {
+                left: -2rem !important;
+            }
+
+            .timeline-item:nth-child(odd)::before {
+                left: -2rem;
+                right: auto;
+            }
+        }
+
+        /* Newsletter */
+        .newsletter {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: var(--secondary);
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            text-align: center;
+            margin: 3rem 0;
+        }
+
+        .newsletter h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .newsletter p {
+            margin-bottom: 1.5rem;
+            opacity: 0.9;
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 0.5rem;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 0.75rem 1rem;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            outline: none;
+        }
+
+        .newsletter-form button {
+            padding: 0.75rem 1.5rem;
+            background: var(--secondary);
+            color: var(--primary);
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .newsletter-form button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        @media (max-width: 768px) {
+            .newsletter-form {
+                flex-direction: column;
+            }
+        }
+
+        /* Scroll Progress Bar */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            width: 0%;
+            transition: width 0.1s ease;
+            z-index: 2000;
+        }
+
+        /* Mouse Glow */
+        .mouse-glow {
+            position: fixed;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(17,24,39,0.08), transparent);
+            pointer-events: none;
+            z-index: 1;
+            display: none;
+            filter: blur(60px);
+        }
+
+        /* Button styles for internal pages */
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: var(--secondary);
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            margin: 0.5rem 0;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+
+        .btn-outline:hover {
+            background: var(--primary);
+            color: var(--secondary);
+        }
+    </style>
+</head>
+<body>
+    <div class="scroll-progress"></div>
+    <div class="loader" id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo" onclick="navigate('/')">
+                <div class="logo-icon">N</div>
+                <span>NBI Clearance</span>
+            </div>
+            <nav id="navbar">
+                <a onclick="navigate('/')">Home</a>
+                <a onclick="navigate('/nbi-clearance-online/')">About</a>
+                <a onclick="navigate('/online-registration/')">Registration</a>
+                <a onclick="navigate('/frequently-asked-questions/')">FAQ</a>
+                <a onclick="navigate('/blog/')">Blog</a>
+                <a onclick="navigate('/contact/')">Contact</a>
+                <button class="nav-cta" onclick="externalRedirect()">Apply Now</button>
+            </nav>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Floating CTA -->
+    <div class="floating-cta" onclick="externalRedirect()">📝</div>
+    <div class="back-to-top" id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</div>
+
+    <!-- Pages Container -->
+    <main id="app"></main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a onclick="navigate('/online-registration/')">Online Registration</a></li>
+                    <li><a onclick="navigate('/online-appointment/')">Book Appointment</a></li>
+                    <li><a onclick="navigate('/renewal/')">Renewal</a></li>
+                    <li><a onclick="navigate('/requirements/')">Requirements</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Important Pages</h3>
+                <ul>
+                    <li><a onclick="navigate('/fees/')">Fees</a></li>
+                    <li><a onclick="navigate('/processing-time/')">Processing Time</a></li>
+                    <li><a onclick="navigate('/branch-locator/')">Branch Locator</a></li>
+                    <li><a onclick="navigate('/clearance-status/')">Check Status</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a onclick="navigate('/blog/')">Latest Articles</a></li>
+                    <li><a onclick="navigate('/frequently-asked-questions/')">FAQ</a></li>
+                    <li><a onclick="navigate('/contact/')">Contact Us</a></li>
+                    <li><a onclick="navigate('/sitemap/')">Sitemap</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a onclick="navigate('/privacy-policy/')">Privacy Policy</a></li>
+                    <li><a onclick="navigate('/terms-and-conditions/')">Terms & Conditions</a></li>
+                    <li><a onclick="navigate('/cookie-policy/')">Cookie Policy</a></li>
+                    <li><a onclick="navigate('/disclaimer/')">Disclaimer</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 NBI Clearance Online. All rights reserved.</p>
+            <p>This is an independent educational resource. Not affiliated with or endorsed by the National Bureau of Investigation.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Global configuration
+        const config = {
+            externalURL: 'https://nbi-clearance-online.com.ph/',
+            currentPage: '/'
+        };
+
+        // Page data
+        const pages = {
+            '/': {
+                title: 'NBI Clearance Online | Complete Registration & Appointment Guide',
+                description: 'Complete NBI Clearance Online Guide. Learn about registration, appointments, renewals, requirements, and processing steps for Philippine National Bureau of Investigation clearance.',
+                content: 'homepage'
+            },
+            '/about/': {
+                title: 'About NBI Clearance Online | Our Mission & Purpose',
+                description: 'Learn about NBI Clearance Online portal. We provide comprehensive guides for NBI clearance registration, appointments, and renewal procedures.',
+                content: 'aboutpage'
+            },
+            '/nbi-clearance-online/': {
+                title: 'What is NBI Clearance? Complete Overview & Information',
+                description: 'Comprehensive guide to NBI Clearance. Understand what it is, who needs it, benefits, types, and how to apply for this important government document.',
+                content: 'nbiclearancepage'
+            },
+            '/online-registration/': {
+                title: 'NBI Clearance Online Registration | Step-by-Step Guide',
+                description: 'Learn how to register for NBI Clearance online. Complete guide with screenshots, requirements, tips, and troubleshooting for successful registration.',
+                content: 'registrationpage'
+            },
+            '/online-appointment/': {
+                title: 'NBI Clearance Online Appointment | Book Your Slot Now',
+                description: 'Book your NBI Clearance appointment online. Guide to scheduling, selection, confirmation, and tips for a smooth appointment experience.',
+                content: 'appointmentpage'
+            },
+            '/renewal/': {
+                title: 'NBI Clearance Renewal Guide | Steps & Requirements',
+                description: 'Complete guide to renewing your NBI Clearance. Requirements, steps, processing time, fees, and important renewal information.',
+                content: 'renewalpage'
+            },
+            '/requirements/': {
+                title: 'NBI Clearance Requirements | Documents Needed',
+                description: 'Complete list of NBI Clearance requirements. Documents needed for first-time applicants, renewals, OFWs, and students.',
+                content: 'requirementspage'
+            },
+            '/fees/': {
+                title: 'NBI Clearance Fees | Payment Options & Costs',
+                description: 'NBI Clearance fee information. Learn about costs, payment methods, discounts, and pricing for all application types.',
+                content: 'feespage'
+            },
+            '/frequently-asked-questions/': {
+                title: 'NBI Clearance FAQ | Answers to Common Questions',
+                description: 'Frequently asked questions about NBI Clearance. Get answers to common questions about registration, appointment, fees, and processing.',
+                content: 'faqpage'
+            },
+            '/blog/': {
+                title: 'NBI Clearance Blog | Latest Articles & Guides',
+                description: 'Latest articles and guides about NBI Clearance. Learn tips, updates, and comprehensive guides for successful application.',
+                content: 'blogpage'
+            },
+            '/contact/': {
+                title: 'Contact NBI Clearance Online | Get Help & Support',
+                description: 'Contact us for NBI Clearance assistance. Get support, ask questions, and find contact information for various NBI offices.',
+                content: 'contactpage'
+            },
+            '/privacy-policy/': {
+                title: 'Privacy Policy | NBI Clearance Online',
+                description: 'Privacy policy for NBI Clearance Online. Learn how we collect, use, and protect your personal information.',
+                content: 'privacypage'
+            },
+            '/terms-and-conditions/': {
+                title: 'Terms & Conditions | NBI Clearance Online',
+                description: 'Terms and conditions for using NBI Clearance Online. Important information about usage rights and responsibilities.',
+                content: 'termspage'
+            }
+        };
+
+        // Navigation function
+        function navigate(page) {
+            const navbar = document.getElementById('navbar');
+            const hamburger = document.getElementById('hamburger');
+            if (navbar && navbar.classList.contains('active')) {
+                navbar.classList.remove('active');
+                hamburger.classList.remove('active');
+            }
+            
+            window.location.hash = page;
+            config.currentPage = page;
+            renderPage(page);
+            window.scrollTo(0, 0);
+        }
+
+        // External redirect
+        function externalRedirect() {
+            window.location.href = config.externalURL;
+        }
+
+        // Render page
+        function renderPage(page) {
+            const pageData = pages[page] || pages['/'];
+            const app = document.getElementById('app');
+            
+            // Update meta tags
+            updateMetaTags(pageData);
+            
+            // Clear app container
+            app.innerHTML = '';
+            
+            // Get page content
+            const contentFunction = window[pageData.content];
+            if (contentFunction) {
+                app.appendChild(contentFunction());
+            }
+            
+            // Re-attach event listeners
+            attachEventListeners();
+        }
+
+        // Update meta tags
+        function updateMetaTags(pageData) {
+            document.title = pageData.title;
+            document.querySelector('meta[name="description"]').setAttribute('content', pageData.description);
+            
+            // Update OG tags
+            let ogTitle = document.querySelector('meta[property="og:title"]');
+            if (!ogTitle) {
+                ogTitle = document.createElement('meta');
+                ogTitle.setAttribute('property', 'og:title');
+                document.head.appendChild(ogTitle);
+            }
+            ogTitle.setAttribute('content', pageData.title);
+            
+            let ogDesc = document.querySelector('meta[property="og:description"]');
+            if (!ogDesc) {
+                ogDesc = document.createElement('meta');
+                ogDesc.setAttribute('property', 'og:description');
+                document.head.appendChild(ogDesc);
+            }
+            ogDesc.setAttribute('content', pageData.description);
+            
+            // Update canonical
+            let canonical = document.querySelector('link[rel="canonical"]');
+            if (!canonical) {
+                canonical = document.createElement('link');
+                canonical.setAttribute('rel', 'canonical');
+                document.head.appendChild(canonical);
+            }
+            canonical.setAttribute('href', `https://nbi-clearance-online.com.ph${config.currentPage}`);
+        }
+
+        // Attach event listeners
+        function attachEventListeners() {
+            // FAQ accordion
+            document.querySelectorAll('.faq-question').forEach(question => {
+                question.addEventListener('click', function() {
+                    const item = this.parentElement;
+                    item.classList.toggle('active');
+                });
+            });
+        }
+
+        // Hamburger menu toggle
+        document.getElementById('hamburger').addEventListener('click', function() {
+            this.classList.toggle('active');
+            document.getElementById('navbar').classList.toggle('active');
+        });
+
+        // Scroll events
+        window.addEventListener('scroll', () => {
+            // Scroll progress bar
+            const scrollProgress = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+            document.querySelector('.scroll-progress').style.width = scrollProgress + '%';
+            
+            // Back to top button
+            const backToTop = document.getElementById('backToTop');
+            if (window.scrollY > 300) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        });
+
+        // Mouse glow effect (optional)
+        document.addEventListener('mousemove', (e) => {
+            const glow = document.querySelector('.mouse-glow');
+            if (glow) {
+                glow.style.left = (e.clientX - 200) + 'px';
+                glow.style.top = (e.clientY - 200) + 'px';
+            }
+        });
+
+        // Load page on startup
+        window.addEventListener('load', () => {
+            const loader = document.getElementById('loader');
+            loader.classList.add('hidden');
+            
+            const hash = window.location.hash.slice(1) || '/';
+            renderPage(hash);
+        });
+
+        window.addEventListener('hashchange', () => {
+            const hash = window.location.hash.slice(1) || '/';
+            renderPage(hash);
+        });
+
+        // Page Content Functions
+
+        function homepage() {
+            const div = document.createElement('div');
+            div.innerHTML = `
+                <!-- Hero Section -->
+                <section class="hero">
+                    <div class="hero-container">
+                        <div class="hero-content">
+                            <h1>Your Complete NBI Clearance Guide</h1>
+                            <p>Master the entire process of NBI Clearance registration, appointment booking, and renewal online. Get comprehensive guidance for Philippine government clearance in one place.</p>
+                            <div class="hero-buttons">
+                                <button class="btn-primary" onclick="externalRedirect()">Apply Now</button>
+                                <button class="btn-secondary" onclick="navigate('/nbi-clearance-online/')">Learn More</button>
+                            </div>
+                        </div>
+                        <div class="hero-image">
+                            <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="400" height="400" fill="rgba(255,255,255,0.05)"/>
+                                <circle cx="200" cy="200" r="150" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                                <path d="M200,100 L280,180 L280,280 L120,280 L120,180 Z" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+                                <circle cx="200" cy="240" r="30" fill="rgba(255,255,255,0.2)"/>
+                            </svg>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Quick Navigation Cards -->
+                <section class="section">
+                    <div class="container">
+                        <div class="section-title">
+                            <h2>Get Started in Minutes</h2>
+                            <p>Choose your path and begin your NBI Clearance journey</p>
+                        </div>
+                        <div class="cards-grid">
+                            <div class="card">
+                                <div class="card-icon">📝</div>
+                                <h3 class="card-title">New Application</h3>
+                                <p class="card-text">Start your NBI Clearance application process with our complete step-by-step guide and required documents checklist.</p>
+                                <a href="#" class="card-link" onclick="navigate('/new-application/')" style="text-decoration: none;">Start Application →</a>
+                            </div>
+                            <div class="card">
+                                <div class="card-icon">🔄</div>
+                                <h3 class="card-title">Renewal</h3>
+                                <p class="card-text">Renew your existing NBI Clearance with updated information and procedures for renewal applications.</p>
+                                <a href="#" class="card-link" onclick="navigate('/renewal/')" style="text-decoration: none;">Renew Now →</a>
+                            </div>
+                            <div class="card">
+                                <div class="card-icon">📋</div>
+                                <h3 class="card-title">Requirements</h3>
+                                <p class="card-text">Complete checklist of all documents and requirements needed for successful NBI Clearance application.</p>
+                                <a href="#" class="card-link" onclick="navigate('/requirements/')" style="text-decoration: none;">View Requirements →</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Statistics Section -->
+                <section class="section" style="background: linear-gradient(135deg, rgba(17,24,39,0.03), rgba(55,65,81,0.03));">
+                    <div class="container">
+                        <div class="stats-grid">
+                            <div class="stat-box">
+                                <div class="stat-number">50K+</div>
+                                <div class="stat-label">Successful Applications</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number">100%</div>
+                                <div class="stat-label">Guide Completion Rate</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number">24/7</div>
+                                <div class="stat-label">Online Access Available</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number">45</div>
+                                <div class="stat-label">NBI Branches Nationwide</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Key Features -->
+                <section class="section">
+                    <div class="container">
+                        <div class="section-title">
+                            <h2>Why Choose Our Guide?</h2>
+                            <p>Comprehensive resources for all your NBI Clearance needs</p>
+                        </div>
+                        <div class="cards-grid">
+                            <div class="card">
+                                <div class="card-icon">✅</div>
+                                <h3 class="card-title">Up-to-Date Information</h3>
+                                <p class="card-text">Latest procedures, requirements, and fees updated regularly to ensure accuracy.</p>
+                            </div>
+                            <div class="card">
+                                <div class="card-icon">🎯</div>
+                                <h3 class="card-title">Step-by-Step Guides</h3>
+                                <p class="card-text">Detailed instructions with screenshots for each process from registration to release.</p>
+                            </div>
+                            <div class="card">
+                                <div class="card-icon">💬</div>
+                                <h3 class="card-title">FAQ & Support</h3>
+                                <p class="card-text">Answers to commonly asked questions and troubleshooting guides for common issues.</p>
+                            </div>
+                            <div class="card">
+                                <div class="card-icon">🏢</div>
+                                <h3 class="card-title">Branch Information</h3>
+                                <p class="card-text">Complete directory of all NBI offices nationwide with location, hours, and contact details.</p>
+                            </div>
+                            <div class="card">
+                                <div class="card-icon">💰</div>
+                                <h3 class="card-title">Fee Information</h3>
+                                <p class="card-text">Transparent pricing and payment options for all application types and special cases.</p>
+                            </div>
+                            <div class="card">
+                                <div class="card-icon">📱</div>
+                                <h3 class="card-title">Mobile Friendly</h3>
+                                <p class="card-text">Access guides anytime, anywhere on any device for ultimate convenience.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CTA Section -->
+                <section class="section" style="background: linear-gradient(135deg, var(--primary), var(--accent));">
+                    <div class="container" style="color: var(--secondary); text-align: center;">
+                        <h2 style="font-size: 2.2rem; margin-bottom: 1rem; color: var(--secondary);">Ready to Apply for NBI Clearance?</h2>
+                        <p style="font-size: 1.1rem; margin-bottom: 2rem; opacity: 0.95;">Start your application today and join thousands of successful applicants</p>
+                        <button class="btn-primary" onclick="externalRedirect()" style="font-size: 1.1rem;">Begin Your Application</button>
+                    </div>
+                </section>
+
+                <!-- FAQ Preview -->
+                <section class="section">
+                    <div class="container">
+                        <div class="section-title">
+                            <h2>Frequently Asked Questions</h2>
+                            <p>Quick answers to common questions about NBI Clearance</p>
+                        </div>
+                        <div style="max-width: 800px; margin: 0 auto;">
+                            <div class="faq-item">
+                                <div class="faq-question">
+                                    <span>What is NBI Clearance used for?</span>
+                                    <span class="faq-toggle">▼</span>
+                                </div>
+                                <div class="faq-answer">NBI Clearance is required for employment abroad, applying for jobs in government or private sectors, traveling internationally, and many other official purposes. It certifies that you have no criminal record.</div>
+                            </div>
+                            <div class="faq-item">
+                                <div class="faq-question">
+                                    <span>How long does NBI Clearance processing take?</span>
+                                    <span class="faq-toggle">▼</span>
+                                </div>
+                                <div class="faq-answer">Standard processing takes 2-5 working days for walk-in applicants. Rush processing (24 hours) is available at higher fees. Online applications may have different processing timelines.</div>
+                            </div>
+                            <div class="faq-item">
+                                <div class="faq-question">
+                                    <span>Can I renew NBI Clearance online?</span>
+                                    <span class="faq-toggle">▼</span>
+                                </div>
+                                <div class="faq-answer">Yes, NBI Clearance can be renewed online through the official NBI website. The renewal process is simpler than the initial application and usually takes 2-3 working days.</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Newsletter -->
+                <section class="section">
+                    <div class="container">
+                        <div class="newsletter">
+                            <h3>Stay Updated</h3>
+                            <p>Subscribe to get the latest NBI Clearance updates and guides</p>
+                            <div class="newsletter-form">
+                                <input type="email" placeholder="Enter your email" required>
+                                <button>Subscribe</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="disclaimer">
+                    <strong>Important Disclaimer:</strong> This website is an independent educational and informational resource about NBI Clearance procedures. It is not affiliated with, endorsed by, sponsored by, or officially connected with the National Bureau of Investigation (NBI) or the Government of the Philippines. All trademarks and official names belong to their respective owners. Users should verify official information through the official NBI website before submitting applications or payments.
+                </div>
+            `;
+            return div;
+        }
+
+        function aboutpage() {
+            const div = document.createElement('div');
+            div.innerHTML = `
+                <section class="section">
+                    <div class="container">
+                        <div class="breadcrumb">
+                            <span onclick="navigate('/')">Home</span>
+                            <span class="separator">/</span>
+                            <span>About</span>
+                        </div>
+                        <h1 style="font-size: 2.5rem; color: var(--heading); margin-bottom: 2rem;">About NBI Clearance Online</h1>
+                        
+                        <div class="content-section">
+                            <h3>Our Mission</h3>
+                            <p>The National Bureau of Investigation (NBI) Clearance has been a crucial document for millions of Filipinos seeking employment, education, and travel opportunities worldwide. Navigating the application process can be challenging and time-consuming without proper guidance. Our mission is to provide comprehensive, accurate, and up-to-date information about NBI Clearance procedures, making the process clear and accessible to everyone.</p>
+                            <p>We are dedicated to empowering applicants with knowledge and resources needed to successfully complete their NBI Clearance applications, whether for the first time or renewal. Our platform serves as a reliable guide through every step of the journey, from understanding requirements to tracking your status after submission.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>What We Offer</h3>
+                            <p>Our comprehensive platform provides:</p>
+                            <ul>
+                                <li><strong>Complete Registration Guides:</strong> Step-by-step instructions with screenshots for online registration</li>
+                                <li><strong>Appointment Booking Assistance:</strong> Detailed guides for scheduling your NBI appointment</li>
+                                <li><strong>Requirements Checklists:</strong> Complete lists of documents needed for different application types</li>
+                                <li><strong>Renewal Instructions:</strong> Simplified procedures for renewing existing clearances</li>
+                                <li><strong>Fee Information:</strong> Transparent pricing for all services and options</li>
+                                <li><strong>Branch Directory:</strong> Information about all NBI offices nationwide</li>
+                                <li><strong>FAQ Sections:</strong> Answers to commonly asked questions</li>
+                                <li><strong>Blog Articles:</strong> Latest updates and detailed guides</li>
+                                <li><strong>Contact Support:</strong> Multiple ways to get assistance</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Why This Resource Exists</h3>
+                            <p>The NBI Clearance process, while straightforward for some, can be confusing and frustrating for first-time applicants. Many people struggle to find accurate information, miss important requirements, or waste time at NBI offices due to incomplete documentation. This often leads to delayed processing and unnecessary stress.</p>
+                            <p>Our platform was created to bridge this information gap. We consolidate all relevant information about NBI Clearance procedures into one accessible location, helping applicants avoid common mistakes and streamline their experience. By providing clear guidance, we save our users time, money, and frustration.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Accuracy and Reliability</h3>
+                            <p>We maintain the highest standards of accuracy by:</p>
+                            <ul>
+                                <li>Regularly updating information based on official NBI announcements</li>
+                                <li>Citing reliable government sources</li>
+                                <li>Keeping track of fee changes and new procedures</li>
+                                <li>Removing outdated information promptly</li>
+                                <li>Cross-referencing with official NBI website</li>
+                                <li>Incorporating user feedback for continuous improvement</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Who We Help</h3>
+                            <p>Our guides are designed for everyone who needs NBI Clearance, including:</p>
+                            <ul>
+                                <li><strong>First-time applicants:</strong> Those applying for their first NBI Clearance</li>
+                                <li><strong>Overseas Filipino Workers (OFW):</strong> Those working abroad needing clearance renewal</li>
+                                <li><strong>Students:</strong> Those requiring clearance for scholarships or travel</li>
+                                <li><strong>Job Applicants:</strong> Those seeking employment locally or internationally</li>
+                                <li><strong>Travelers:</strong> Those needing clearance for visa applications</li>
+                                <li><strong>Business Professionals:</strong> Those in regulated industries requiring clearance</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Contact and Support</h3>
+                            <p>While we provide comprehensive guides, we understand that individual situations may require personalized assistance. For questions beyond our guides, please visit our contact page or reach out to your nearest NBI office directly. Our goal is to equip you with knowledge, but the official NBI remains your primary resource for official decisions.</p>
+                        </div>
+
+                        <div class="disclaimer">
+                            <strong>Important Disclaimer:</strong> This website is an independent educational and informational resource about NBI Clearance procedures. It is not affiliated with, endorsed by, sponsored by, or officially connected with the National Bureau of Investigation (NBI) or the Government of the Philippines. All trademarks and official names belong to their respective owners. Users should verify official information through the official NBI website before submitting applications or payments.
+                        </div>
+                    </div>
+                </section>
+            `;
+            return div;
+        }
+
+        function nbiclearancepage() {
+            const div = document.createElement('div');
+            div.innerHTML = `
+                <section class="section">
+                    <div class="container">
+                        <div class="breadcrumb">
+                            <span onclick="navigate('/')">Home</span>
+                            <span class="separator">/</span>
+                            <span>NBI Clearance</span>
+                        </div>
+                        <h1 style="font-size: 2.5rem; color: var(--heading); margin-bottom: 2rem;">What is NBI Clearance? Complete Overview</h1>
+                        
+                        <div class="content-section">
+                            <h3>Definition and Purpose</h3>
+                            <p>The National Bureau of Investigation (NBI) Clearance is an official document issued by the Philippines National Bureau of Investigation certifying that an individual has no derogatory criminal record. It is one of the most important documents required by Filipinos for various purposes including employment, education, travel, and other official transactions. The clearance serves as proof that the applicant is a law-abiding citizen with no criminal history that would prevent them from pursuing their desired opportunities.</p>
+                            <p>This document is recognized internationally and is often required by foreign employers, educational institutions, immigration authorities, and government agencies. The clearance is particularly crucial for overseas Filipino workers (OFWs), international job seekers, and individuals applying for visas to various countries.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Who Issues NBI Clearance?</h3>
+                            <p>The NBI Clearance is issued exclusively by the National Bureau of Investigation, which is the primary government agency responsible for criminal investigations and intelligence operations in the Philippines. The NBI operates multiple offices across the country, with the main office located in Manila. All NBI clearances are issued with the same authority and validity, regardless of which branch office processes the application.</p>
+                            <p>When you apply for NBI Clearance at any NBI office or online, your information is verified against the national criminal database maintained by the NBI. This ensures that all clearances issued carry the same weight and authenticity, recognized by both local and international institutions.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Why Do You Need NBI Clearance?</h3>
+                            <p>NBI Clearance is required for numerous purposes:</p>
+                            <ul>
+                                <li><strong>Employment:</strong> Most employers require clearance for hiring, especially for sensitive positions</li>
+                                <li><strong>Overseas Employment:</strong> Essential for Filipinos seeking to work abroad</li>
+                                <li><strong>Education:</strong> Required for scholarship applications and university enrollment</li>
+                                <li><strong>Travel:</strong> Often needed for visa applications to various countries</li>
+                                <li><strong>Government Transactions:</strong> Required for various government services and licenses</li>
+                                <li><strong>Immigration:</strong> Needed for immigration and naturalization processes</li>
+                                <li><strong>Professional Licensing:</strong> Required by regulated professions</li>
+                                <li><strong>Loan Applications:</strong> Some financial institutions request clearance</li>
+                                <li><strong>Security Clearance:</strong> Required for government and sensitive positions</li>
+                                <li><strong>Retirement Benefits:</strong> May be required for claiming certain benefits</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Types of NBI Clearance</h3>
+                            <p>There are several types of NBI Clearance based on the applicant's status and requirements:</p>
+                            <ul>
+                                <li><strong>Regular Clearance:</strong> For general purposes, standard processing time</li>
+                                <li><strong>Rush Clearance:</strong> 24-hour processing for urgent needs at additional cost</li>
+                                <li><strong>Express Clearance:</strong> 1-2 hour processing available at selected offices</li>
+                                <li><strong>Renewal Clearance:</strong> For those renewing existing clearances</li>
+                                <li><strong>OFW Clearance:</strong> Specifically for overseas Filipino workers</li>
+                                <li><strong>Student Clearance:</strong> For educational purposes</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Validity Period</h3>
+                            <p>NBI Clearance is valid for three (3) years from the date of issuance. After this period, you must renew your clearance if you still need it for employment or other purposes. The validity period is strictly enforced by most institutions and immigration authorities, so it's important to renew before expiration if you anticipate needing it.</p>
+                            <p>Some institutions may accept clearances that are slightly expired if renewal is in progress, but it's always best to ensure your clearance is current before submission. The three-year validity allows for multiple uses throughout the validity period without needing to apply for a new one each time.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>How to Obtain NBI Clearance</h3>
+                            <p>There are two main methods to obtain NBI Clearance:</p>
+                            <h4 style="margin-top: 1rem;">1. Online Application</h4>
+                            <p>The modern and convenient method. You can:</p>
+                            <ul>
+                                <li>Register online through the official NBI website</li>
+                                <li>Book an appointment at your preferred NBI office</li>
+                                <li>Pay fees online or at the office</li>
+                                <li>Come for biometric data collection at scheduled time</li>
+                                <li>Receive clearance once processing is complete</li>
+                            </ul>
+                            <h4 style="margin-top: 1rem;">2. Walk-in Application</h4>
+                            <p>The traditional method where you:</p>
+                            <ul>
+                                <li>Visit an NBI office directly</li>
+                                <li>Undergo manual processing of your application</li>
+                                <li>Provide required documents and biometric data</li>
+                                <li>Pay applicable fees</li>
+                                <li>Collect clearance on scheduled date</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Requirements for NBI Clearance</h3>
+                            <p>Basic requirements include:</p>
+                            <ul>
+                                <li>Valid identification (ID) - passport, driver's license, or government ID</li>
+                                <li>Original document to be presented at NBI office</li>
+                                <li>Legible fingerprints (will be taken at NBI office)</li>
+                                <li>Correct personal information</li>
+                                <li>Applicable fees</li>
+                            </ul>
+                            <p>Additional requirements may apply based on your status (OFW, student, etc.). Refer to our detailed requirements section for complete information.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Cost and Payment Options</h3>
+                            <p>NBI Clearance fees vary based on processing speed:</p>
+                            <ul>
+                                <li><strong>Standard Processing (2-5 days):</strong> Usually ₱115-150</li>
+                                <li><strong>Rush Processing (24 hours):</strong> Usually ₱300-400</li>
+                                <li><strong>Express Processing (1-2 hours):</strong> Usually ₱500+</li>
+                            </ul>
+                            <p>Payment can be made through various channels including cash at NBI offices, online payment, and at authorized payment centers. The fees are subject to change, so always verify current rates at your nearest NBI office or on the official website.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Processing Timeline</h3>
+                            <p>The time to receive your NBI Clearance depends on the processing type you choose:</p>
+                            <ul>
+                                <li><strong>Standard:</strong> 2-5 working days</li>
+                                <li><strong>Rush:</strong> 24 hours</li>
+                                <li><strong>Express:</strong> 1-2 hours</li>
+                            </ul>
+                            <p>Processing times may vary during peak seasons or system maintenance. Once processing is complete, you receive notification and can collect your clearance.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Clearing Negative Records</h3>
+                            <p>If your application is rejected due to existing records, you have options:</p>
+                            <ul>
+                                <li><strong>Appeal Process:</strong> File an appeal with documented evidence of case dismissal</li>
+                                <li><strong>Case Clearance:</strong> If charges were dismissed or resolved, submit relevant court documents</li>
+                                <li><strong>Character Rehabilitation:</strong> Through formal legal procedures in court</li>
+                            </ul>
+                            <p>The process requires proper legal documentation and may take considerable time. Consult with a legal expert for guidance on your specific situation.</p>
+                        </div>
+
+                        <div class="section" style="background: linear-gradient(135deg, var(--primary), var(--accent));">
+                            <div class="container" style="color: var(--secondary); text-align: center;">
+                                <h2 style="font-size: 2rem; margin-bottom: 1rem; color: var(--secondary);">Ready to Apply?</h2>
+                                <p style="margin-bottom: 1.5rem; opacity: 0.95;">Start your NBI Clearance application today</p>
+                                <button class="btn-primary" onclick="externalRedirect()">Apply Now</button>
+                            </div>
+                        </div>
+
+                        <div class="disclaimer">
+                            <strong>Important Disclaimer:</strong> This website is an independent educational and informational resource about NBI Clearance procedures. It is not affiliated with, endorsed by, sponsored by, or officially connected with the National Bureau of Investigation (NBI) or the Government of the Philippines.
+                        </div>
+                    </div>
+                </section>
+            `;
+            return div;
+        }
+
+        function registrationpage() {
+            const div = document.createElement('div');
+            div.innerHTML = `
+                <section class="section">
+                    <div class="container">
+                        <div class="breadcrumb">
+                            <span onclick="navigate('/')">Home</span>
+                            <span class="separator">/</span>
+                            <span>Online Registration</span>
+                        </div>
+                        <h1 style="font-size: 2.5rem; color: var(--heading); margin-bottom: 2rem;">NBI Clearance Online Registration Guide</h1>
+                        
+                        <div class="content-section">
+                            <h3>Introduction to Online Registration</h3>
+                            <p>The online registration system for NBI Clearance has revolutionized how Filipinos apply for this important document. Instead of standing in long queues at NBI offices, you can now register from the comfort of your home using your computer or smartphone. The process is straightforward, secure, and significantly faster than traditional walk-in applications. This comprehensive guide will walk you through every step, ensuring you complete your registration successfully and avoid common mistakes.</p>
+                            <p>Online registration is the modern and preferred method for applying for NBI Clearance. It allows you to book an appointment at your preferred NBI office, submit basic information in advance, and pay fees online. You only need to visit the NBI office for biometric data collection and clearance release, significantly reducing your time and effort.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Before You Start: What You'll Need</h3>
+                            <p>Gather the following items before beginning your registration:</p>
+                            <ul>
+                                <li>Valid government-issued ID (passport, driver's license, or similar)</li>
+                                <li>Computer, tablet, or smartphone with internet connection</li>
+                                <li>Email address</li>
+                                <li>Mobile phone number</li>
+                                <li>Valid payment method (credit card, debit card, or online banking)</li>
+                                <li>Scanned copy of your ID (JPG or PDF format)</li>
+                                <li>A clear photograph (for some applications)</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Step-by-Step Registration Process</h3>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 1: Access the Official NBI Website</h4>
+                            <p>Visit the official NBI website at www.nbi.gov.ph and look for the "Online Services" or "NBI Clearance" section. Make sure you're on the official website by checking the URL and security indicators. Bookmark the page for future reference.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 2: Create Your Account</h4>
+                            <p>Click on "Register" or "Create Account" and fill in the following information:</p>
+                            <ul>
+                                <li>Full Name (as it appears on your ID)</li>
+                                <li>Date of Birth</li>
+                                <li>Email Address</li>
+                                <li>Mobile Number</li>
+                                <li>Create a password (must be secure)</li>
+                            </ul>
+                            <p>Verify your email address by clicking the confirmation link sent to your email. This verification is crucial and must be completed before proceeding.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 3: Complete Your Profile</h4>
+                            <p>Log in with your new account and complete your profile information:</p>
+                            <ul>
+                                <li>Full legal name (first, middle, last)</li>
+                                <li>Date of birth</li>
+                                <li>Place of birth</li>
+                                <li>Nationality</li>
+                                <li>Gender</li>
+                                <li>Marital status</li>
+                                <li>Height and distinguishing marks</li>
+                                <li>Current address</li>
+                                <li>Identification number and type</li>
+                            </ul>
+                            <p>Ensure all information matches exactly with your government ID. Any discrepancies can cause delays or rejection.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 4: Upload Required Documents</h4>
+                            <p>Upload the following documents in the specified format:</p>
+                            <ul>
+                                <li>Scanned copy of your valid ID (JPG, PNG, or PDF - max 5MB)</li>
+                                <li>Photograph (4x6 or 2x2 inches - JPG or PNG)</li>
+                                <li>Any additional documents required for your application type</li>
+                            </ul>
+                            <p>Ensure documents are clear, legible, and properly scanned. Blurry or low-quality uploads will be rejected and cause delays.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 5: Select Application Type</h4>
+                            <p>Choose the type of clearance you need:</p>
+                            <ul>
+                                <li>First-time Application</li>
+                                <li>Renewal</li>
+                                <li>Replacement/Duplicate</li>
+                                <li>Special Purpose (OFW, Student, etc.)</li>
+                            </ul>
+                            <p>Each type may have different requirements. Select carefully based on your situation.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 6: Select Processing Type</h4>
+                            <p>Choose your preferred processing speed:</p>
+                            <ul>
+                                <li>Standard (2-5 working days) - Lower cost</li>
+                                <li>Rush (24 hours) - Additional fee</li>
+                                <li>Express (1-2 hours) - Highest cost</li>
+                            </ul>
+                            <p>Note that express service may not be available at all locations. Check availability in your area.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 7: Book Your Appointment</h4>
+                            <p>Select your preferred NBI office and available date/time:</p>
+                            <ul>
+                                <li>Browse list of NBI offices nationwide</li>
+                                <li>Check available appointment slots</li>
+                                <li>Choose your preferred date and time</li>
+                                <li>Confirm your appointment selection</li>
+                            </ul>
+                            <p>During peak seasons, appointment slots fill quickly. If your preferred time is unavailable, try alternative dates or offices.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 8: Review and Submit</h4>
+                            <p>Carefully review all the information you've entered:</p>
+                            <ul>
+                                <li>Verify personal information accuracy</li>
+                                <li>Check all uploaded documents are visible</li>
+                                <li>Confirm appointment details</li>
+                                <li>Review fees and total amount</li>
+                            </ul>
+                            <p>Make corrections if needed before final submission.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 9: Process Payment</h4>
+                            <p>Pay the application fee through your chosen payment method:</p>
+                            <ul>
+                                <li>Credit/Debit Card (Visa, Mastercard, etc.)</li>
+                                <li>Online Banking</li>
+                                <li>E-wallet (GCash, PayMaya, etc.)</li>
+                                <li>Payment at NBI office (if applicable)</li>
+                            </ul>
+                            <p>Ensure your payment goes through successfully. Keep your transaction receipt as proof of payment.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 10: Receive Confirmation</h4>
+                            <p>Once registration is complete, you'll receive:</p>
+                            <ul>
+                                <li>Confirmation email with application number</li>
+                                <li>Appointment details and confirmation</li>
+                                <li>Receipt of payment</li>
+                                <li>Instructions for the appointment day</li>
+                            </ul>
+                            <p>Save all confirmation emails and screenshots for your records.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>On Appointment Day</h3>
+                            <p>When you arrive at your scheduled appointment:</p>
+                            <ul>
+                                <li>Come 15 minutes early with your confirmation email or application number</li>
+                                <li>Bring your original valid ID used during registration</li>
+                                <li>Have your contact information ready</li>
+                                <li>Be prepared for biometric data collection (fingerprints and photograph)</li>
+                                <li>Pay remaining balance if applicable</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>After Submission</h3>
+                            <p>After submitting your application:</p>
+                            <ul>
+                                <li>Your application enters the processing queue</li>
+                                <li>The NBI verifies your information against their database</li>
+                                <li>Biometric data is processed and cross-referenced</li>
+                                <li>You receive notification once processing is complete</li>
+                                <li>Collect your clearance at the scheduled office</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Common Registration Mistakes to Avoid</h3>
+                            <ul>
+                                <li><strong>Typos in Personal Information:</strong> This is the most common cause of delays. Double-check your spelling, especially for names.</li>
+                                <li><strong>Using Nicknames:</strong> Always use your legal name as it appears on your ID.</li>
+                                <li><strong>Poor Document Quality:</strong> Upload clear, readable scans. Blurry documents will be rejected.</li>
+                                <li><strong>Wrong ID Type:</strong> Make sure you select the correct ID type used in registration.</li>
+                                <li><strong>Expired ID:</strong> Your ID must be valid at the time of application.</li>
+                                <li><strong>Incomplete Information:</strong> Fill in all required fields. Leaving fields blank will prevent submission.</li>
+                                <li><strong>Payment Issues:</strong> Ensure payment goes through completely before closing the browser.</li>
+                                <li><strong>Outdated Contact Information:</strong> Use current email and phone number for notifications.</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Troubleshooting Common Issues</h3>
+                            
+                            <h4 style="margin-top: 1.5rem;">Registration Won't Submit</h4>
+                            <p>Check if all required fields are completed. Look for error messages indicating missing information. Try using a different browser or clearing your cache.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Payment Declined</h4>
+                            <p>Ensure your payment method is valid and has sufficient funds. Try a different payment method or contact your bank to authorize the transaction.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Document Upload Failed</h4>
+                            <p>Check file format and size. Ensure file is less than 5MB and is in JPG, PNG, or PDF format. Try re-scanning your document.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Can't Find Available Appointments</h4>
+                            <p>Try other NBI offices or future dates. Check back regularly as new slots are released periodically.</p>
+                        </div>
+
+                        <div class="section" style="background: linear-gradient(135deg, var(--primary), var(--accent));">
+                            <div class="container" style="color: var(--secondary); text-align: center;">
+                                <h2 style="font-size: 2rem; margin-bottom: 1rem; color: var(--secondary);">Ready to Register?</h2>
+                                <p style="margin-bottom: 1.5rem; opacity: 0.95;">Start your online registration now</p>
+                                <button class="btn-primary" onclick="externalRedirect()">Begin Registration</button>
+                            </div>
+                        </div>
+
+                        <div class="disclaimer">
+                            <strong>Important Disclaimer:</strong> This website is an independent educational and informational resource about NBI Clearance procedures. It is not affiliated with, endorsed by, sponsored by, or officially connected with the National Bureau of Investigation (NBI) or the Government of the Philippines.
+                        </div>
+                    </div>
+                </section>
+            `;
+            return div;
+        }
+
+        function appointmentpage() {
+            const div = document.createElement('div');
+            div.innerHTML = `
+                <section class="section">
+                    <div class="container">
+                        <div class="breadcrumb">
+                            <span onclick="navigate('/')">Home</span>
+                            <span class="separator">/</span>
+                            <span>Online Appointment</span>
+                        </div>
+                        <h1 style="font-size: 2.5rem; color: var(--heading); margin-bottom: 2rem;">NBI Clearance Online Appointment Booking Guide</h1>
+                        
+                        <div class="content-section">
+                            <h3>Booking Your NBI Appointment</h3>
+                            <p>The NBI appointment system allows you to schedule a specific time to visit an NBI office for biometric data collection. This eliminates the need to wait in long queues and ensures efficient processing of your application. Booking an appointment is quick, easy, and should be done immediately after online registration for the best availability.</p>
+                            <p>Appointments can be booked for 7 to 30 days in advance, depending on availability at your chosen office. During peak seasons, slots may fill up quickly, so it's advisable to book as soon as you've registered.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Why Book an Appointment?</h3>
+                            <ul>
+                                <li><strong>Shorter Wait Times:</strong> No standing in long queues at the office</li>
+                                <li><strong>Scheduled Processing:</strong> Know exactly when you'll be seen</li>
+                                <li><strong>Better Planning:</strong> Plan your schedule around your appointment</li>
+                                <li><strong>Faster Service:</strong> Reduced office congestion means quicker service</li>
+                                <li><strong>Guaranteed Slot:</strong> Your spot is guaranteed at your booked time</li>
+                                <li><strong>Less Stress:</strong> No worries about office capacity or availability</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Step-by-Step Appointment Booking</h3>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 1: Access Your Account</h4>
+                            <p>Log in to your NBI online account using your email and password. Once logged in, navigate to the appointments or scheduling section.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 2: Choose Your Office Location</h4>
+                            <p>Select the NBI office where you'd like to have your appointment:</p>
+                            <ul>
+                                <li>Browse the list of all NBI offices nationwide</li>
+                                <li>Filter by region or city for easier selection</li>
+                                <li>Check office details (address, phone, operating hours)</li>
+                                <li>Consider location convenience and travel time</li>
+                            </ul>
+                            <p>If you're traveling or relocating, you can choose an office in your destination area.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 3: Select Your Preferred Date</h4>
+                            <p>Choose the date that works best for you:</p>
+                            <ul>
+                                <li>View available dates in the calendar</li>
+                                <li>Dates with available slots appear clickable</li>
+                                <li>Book at least a few days in advance</li>
+                                <li>Consider weekday vs. weekend availability</li>
+                            </ul>
+                            <p>Weekend appointments may be available at limited locations. Weekdays typically have more availability.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 4: Select Your Preferred Time</h4>
+                            <p>Once you choose a date, available time slots appear:</p>
+                            <ul>
+                                <li>Browse available time slots</li>
+                                <li>Morning slots (6:00 AM - 12:00 PM) often fill quickly</li>
+                                <li>Afternoon slots (1:00 PM - 5:00 PM) are usually less congested</li>
+                                <li>Select a time that suits your schedule</li>
+                            </ul>
+                            <p>Remember to choose a time when you can realistically be at the office.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 5: Confirm Your Appointment</h4>
+                            <p>Review your appointment details before confirming:</p>
+                            <ul>
+                                <li>Office name and address</li>
+                                <li>Date of appointment</li>
+                                <li>Time of appointment</li>
+                                <li>Your registered personal information</li>
+                            </ul>
+                            <p>Make corrections if needed, then click "Confirm Appointment."</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 6: Receive Confirmation</h4>
+                            <p>Once confirmed, you'll receive:</p>
+                            <ul>
+                                <li>Email confirmation with appointment details</li>
+                                <li>Your application reference number</li>
+                                <li>Instructions for appointment day</li>
+                                <li>Office contact information</li>
+                            </ul>
+                            <p>Save or print this confirmation for your records.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>What to Bring to Your Appointment</h3>
+                            <p>When you arrive for your appointment, bring:</p>
+                            <ul>
+                                <li><strong>Original Valid ID:</strong> The same ID used during registration</li>
+                                <li><strong>Appointment Confirmation:</strong> Email or printed confirmation</li>
+                                <li><strong>Application Reference Number:</strong> From your confirmation</li>
+                                <li><strong>Payment Receipt:</strong> If you paid online in advance</li>
+                                <li><strong>Additional Documents:</strong> Any special requirements for your application type</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>What Happens During Your Appointment</h3>
+                            
+                            <h4 style="margin-top: 1.5rem;">1. Check-in (5 minutes)</h4>
+                            <p>Upon arrival, check in at the receptionist desk:</p>
+                            <ul>
+                                <li>Present your appointment confirmation</li>
+                                <li>Provide your reference number</li>
+                                <li>Verify your personal information</li>
+                                <li>Complete any final documentation</li>
+                            </ul>
+                            
+                            <h4 style="margin-top: 1.5rem;">2. Document Verification (5 minutes)</h4>
+                            <p>An NBI officer will:</p>
+                            <ul>
+                                <li>Check your original valid ID</li>
+                                <li>Verify information matches your registration</li>
+                                <li>Examine all submitted documents</li>
+                                <li>Answer any questions</li>
+                            </ul>
+                            
+                            <h4 style="margin-top: 1.5rem;">3. Biometric Data Collection (10 minutes)</h4>
+                            <p>This crucial step involves:</p>
+                            <ul>
+                                <li>Fingerprinting (all 10 fingers)</li>
+                                <li>Digital photograph (if not yet provided)</li>
+                                <li>Signature capture</li>
+                                <li>Iris scanning (at some offices)</li>
+                            </ul>
+                            <p>These biometrics are compared against national database to verify your record.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">4. Payment (if not yet paid)</h4>
+                            <p>If you haven't paid online:</p>
+                            <ul>
+                                <li>Payment accepted in cash</li>
+                                <li>Card payments at some offices</li>
+                                <li>Official receipt provided</li>
+                            </ul>
+                            
+                            <h4 style="margin-top: 1.5rem;">5. Processing Notification</h4>
+                            <p>You'll receive:</p>
+                            <ul>
+                                <li>Estimated processing time</li>
+                                <li>Expected release date</li>
+                                <li>Collection instructions</li>
+                                <li>Contact information for updates</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Appointment Rescheduling and Cancellation</h3>
+                            
+                            <h4 style="margin-top: 1.5rem;">How to Reschedule</h4>
+                            <p>If you need to change your appointment:</p>
+                            <ul>
+                                <li>Log into your account at least 24 hours before appointment</li>
+                                <li>Click "Manage Appointments"</li>
+                                <li>Select your appointment and click "Reschedule"</li>
+                                <li>Choose new date and time</li>
+                                <li>Confirm changes</li>
+                            </ul>
+                            <p>Rescheduling is free but must be done in advance.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">How to Cancel</h4>
+                            <p>To cancel your appointment:</p>
+                            <ul>
+                                <li>Log into your account before appointment date</li>
+                                <li>Select your appointment</li>
+                                <li>Click "Cancel Appointment"</li>
+                                <li>Confirm cancellation</li>
+                                <li>Reschedule for a later date if needed</li>
+                            </ul>
+                            <p>Cancellation should be done at least 24 hours in advance to avoid forfeiting your slot.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>No-Show Policy</h3>
+                            <p>Missing your appointment without cancellation has consequences:</p>
+                            <ul>
+                                <li>Your appointment slot is lost and reopened for other applicants</li>
+                                <li>Processing of your application is delayed</li>
+                                <li>You may be required to reschedule and possibly pay rescheduling fees</li>
+                                <li>Multiple no-shows may result in account suspension</li>
+                            </ul>
+                            <p>If you realize you'll miss your appointment, cancel or reschedule immediately.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>After Your Appointment</h3>
+                            <p>Following your appointment visit:</p>
+                            <ul>
+                                <li>Your application enters formal processing</li>
+                                <li>Biometric data is verified against NBI database</li>
+                                <li>Background check is conducted</li>
+                                <li>You receive processing updates via email/SMS</li>
+                                <li>Clearance is ready for collection on scheduled date</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Tips for a Smooth Appointment</h3>
+                            <ul>
+                                <li>Arrive 10-15 minutes early but not much earlier</li>
+                                <li>Bring all required documents</li>
+                                <li>Wear clothes that clearly show your face for photo</li>
+                                <li>Ensure your ID is still valid</li>
+                                <li>Have your reference number handy</li>
+                                <li>Be prepared to wait a bit even with appointment</li>
+                                <li>Bring a pen for any forms</li>
+                                <li>Have correct information ready</li>
+                            </ul>
+                        </div>
+
+                        <div class="section" style="background: linear-gradient(135deg, var(--primary), var(--accent));">
+                            <div class="container" style="color: var(--secondary); text-align: center;">
+                                <h2 style="font-size: 2rem; margin-bottom: 1rem; color: var(--secondary);">Book Your Appointment Today</h2>
+                                <p style="margin-bottom: 1.5rem; opacity: 0.95;">Schedule your NBI appointment and move forward</p>
+                                <button class="btn-primary" onclick="externalRedirect()">Book Appointment</button>
+                            </div>
+                        </div>
+
+                        <div class="disclaimer">
+                            <strong>Important Disclaimer:</strong> This website is an independent educational and informational resource about NBI Clearance procedures. It is not affiliated with, endorsed by, sponsored by, or officially connected with the National Bureau of Investigation (NBI) or the Government of the Philippines.
+                        </div>
+                    </div>
+                </section>
+            `;
+            return div;
+        }
+
+        function renewalpage() {
+            const div = document.createElement('div');
+            div.innerHTML = `
+                <section class="section">
+                    <div class="container">
+                        <div class="breadcrumb">
+                            <span onclick="navigate('/')">Home</span>
+                            <span class="separator">/</span>
+                            <span>Renewal</span>
+                        </div>
+                        <h1 style="font-size: 2.5rem; color: var(--heading); margin-bottom: 2rem;">NBI Clearance Renewal Guide</h1>
+                        
+                        <div class="content-section">
+                            <h3>Why Renew Your NBI Clearance?</h3>
+                            <p>NBI Clearance is valid for three years from the date of issuance. After this period expires, you'll need to renew your clearance if you still require it for employment, travel, or other purposes. The renewal process is simpler and faster than the initial application since most of your information is already in the NBI database. Renewing on time ensures you always have a valid clearance when you need it.</p>
+                            <p>Many employers and institutions require a current clearance, so it's important to start the renewal process before your current one expires. Early renewal can prevent problems when you need your clearance urgently.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Eligibility for Renewal</h3>
+                            <p>You can renew your NBI Clearance if:</p>
+                            <ul>
+                                <li>Your current clearance is expired or about to expire (within 6 months)</li>
+                                <li>Your original clearance was issued by the NBI Philippines</li>
+                                <li>You had no negative records on your previous clearance</li>
+                                <li>You have maintained a clean record since your last clearance</li>
+                                <li>You have a valid government-issued ID</li>
+                            </ul>
+                            <p>If your previous clearance was rejected or had negative records, renewal may not be available until the records are cleared.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>When to Renew</h3>
+                            <p>Start your renewal process:</p>
+                            <ul>
+                                <li><strong>Before Expiration:</strong> Ideally 1-2 months before expiration</li>
+                                <li><strong>After Expiration (Emergency):</strong> You can still renew after expiration, but it's not ideal</li>
+                                <li><strong>1-6 Months Before:</strong> Optimal time window for renewal</li>
+                                <li><strong>Not Recommended:</strong> Waiting until the last day, as processing takes time</li>
+                            </ul>
+                            <p>Check your clearance document for the exact expiration date and plan accordingly.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Documents Needed for Renewal</h3>
+                            <p>Renewing requires fewer documents than the initial application:</p>
+                            <ul>
+                                <li><strong>Valid Government ID:</strong> Original ID to present at office</li>
+                                <li><strong>Original or Certified Copy:</strong> Of your expiring/expired clearance (if available)</li>
+                                <li><strong>Reference Number:</strong> From your previous NBI application</li>
+                                <li><strong>Current Address:</strong> If you've moved since last clearance</li>
+                            </ul>
+                            <p>Additional documents may be required if there were any changes to your personal information.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Renewal Fees</h3>
+                            <p>Renewal fees are typically the same or slightly lower than initial application:</p>
+                            <ul>
+                                <li><strong>Standard Renewal (2-5 days):</strong> Usually ₱115-150</li>
+                                <li><strong>Rush Renewal (24 hours):</strong> Usually ₱300-400</li>
+                                <li><strong>Express Renewal (1-2 hours):</strong> Usually ₱500+</li>
+                            </ul>
+                            <p>Fees are subject to change. Verify current rates at your NBI office or on the official website.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Online Renewal Process</h3>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 1: Log Into Your Account</h4>
+                            <p>Access your existing NBI online account or create a new one if needed. Your previous registration data should still be available.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 2: Select Renewal Option</h4>
+                            <p>Choose "Renewal" as your application type when prompted. This streamlines the process by retaining your previous information.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 3: Verify Personal Information</h4>
+                            <p>Confirm all your personal information is still accurate:</p>
+                            <ul>
+                                <li>Name and date of birth</li>
+                                <li>Current address</li>
+                                <li>Contact information</li>
+                                <li>ID details</li>
+                            </ul>
+                            <p>Update any information that has changed, such as name (due to marriage) or address (due to moving).</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 4: Upload Documents</h4>
+                            <p>Upload required renewal documents:</p>
+                            <ul>
+                                <li>Copy of your valid ID</li>
+                                <li>Copy of your previous NBI Clearance (if available)</li>
+                                <li>Current photograph (if not using same as before)</li>
+                            </ul>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 5: Select Processing Type</h4>
+                            <p>Choose your preferred processing speed and pay the applicable fee.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 6: Book Appointment</h4>
+                            <p>Select your preferred NBI office and available appointment date/time for biometric recapture.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 7: Complete Payment</h4>
+                            <p>Pay the renewal fee through your chosen payment method.</p>
+                            
+                            <h4 style="margin-top: 1.5rem;">Step 8: Attend Your Appointment</h4>
+                            <p>Visit the NBI office on your scheduled appointment to provide updated biometric data and receive your renewed clearance.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Processing Time for Renewal</h3>
+                            <p>Renewal processing is typically faster than initial applications:</p>
+                            <ul>
+                                <li><strong>Standard:</strong> 1-3 working days (vs. 2-5 for new applications)</li>
+                                <li><strong>Rush:</strong> 24 hours</li>
+                                <li><strong>Express:</strong> 1-2 hours</li>
+                            </ul>
+                            <p>Faster processing is possible because your information is already verified in the NBI system.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Renewal with Changes in Personal Information</h3>
+                            
+                            <h4 style="margin-top: 1.5rem;">Name Change (Due to Marriage)</h4>
+                            <p>If your name has changed:</p>
+                            <ul>
+                                <li>Submit marriage certificate or court order</li>
+                                <li>Provide ID with updated name</li>
+                                <li>Processing may take slightly longer</li>
+                            </ul>
+                            
+                            <h4 style="margin-top: 1.5rem;">Address Change</h4>
+                            <p>If you've moved:</p>
+                            <ul>
+                                <li>Update your address during renewal</li>
+                                <li>May need to provide proof of address (utility bill, lease, etc.)</li>
+                                <li>Processing proceeds normally</li>
+                            </ul>
+                            
+                            <h4 style="margin-top: 1.5rem;">ID Renewal/Change</h4>
+                            <p>If your ID has changed:</p>
+                            <ul>
+                                <li>Use the new ID for renewal application</li>
+                                <li>Provide details of old ID as reference</li>
+                                <li>Verification may take a bit longer</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Renewal Tracking</h3>
+                            <p>Monitor your renewal status:</p>
+                            <ul>
+                                <li>Log into your NBI account anytime to check status</li>
+                                <li>Receive email updates at each processing stage</li>
+                                <li>SMS notifications for milestone updates</li>
+                                <li>Final notification when ready for collection</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Renewal Collection</h3>
+                            <p>When your renewed clearance is ready:</p>
+                            <ul>
+                                <li>You'll receive notification via email and SMS</li>
+                                <li>Visit the NBI office where you applied</li>
+                                <li>Bring your reference number and valid ID</li>
+                                <li>Complete collection formalities</li>
+                                <li>Your renewed clearance is valid for another 3 years</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>What If You Missed the Renewal Window?</h3>
+                            <p>If your clearance has expired:</p>
+                            <ul>
+                                <li>You can still renew your clearance</li>
+                                <li>The process is the same, but urgency is higher</li>
+                                <li>Consider rush or express processing</li>
+                                <li>Some institutions may not accept recently expired clearances</li>
+                            </ul>
+                            <p>Don't delay if your clearance has expired and you need it urgently.</p>
+                        </div>
+
+                        <div class="section" style="background: linear-gradient(135deg, var(--primary), var(--accent));">
+                            <div class="container" style="color: var(--secondary); text-align: center;">
+                                <h2 style="font-size: 2rem; margin-bottom: 1rem; color: var(--secondary);">Renew Your Clearance Now</h2>
+                                <p style="margin-bottom: 1.5rem; opacity: 0.95;">Keep your NBI Clearance current and valid</p>
+                                <button class="btn-primary" onclick="externalRedirect()">Start Renewal</button>
+                            </div>
+                        </div>
+
+                        <div class="disclaimer">
+                            <strong>Important Disclaimer:</strong> This website is an independent educational and informational resource about NBI Clearance procedures. It is not affiliated with, endorsed by, sponsored by, or officially connected with the National Bureau of Investigation (NBI) or the Government of the Philippines.
+                        </div>
+                    </div>
+                </section>
+            `;
+            return div;
+        }
+
+        function requirementspage() {
+            const div = document.createElement('div');
+            div.innerHTML = `
+                <section class="section">
+                    <div class="container">
+                        <div class="breadcrumb">
+                            <span onclick="navigate('/')">Home</span>
+                            <span class="separator">/</span>
+                            <span>Requirements</span>
+                        </div>
+                        <h1 style="font-size: 2.5rem; color: var(--heading); margin-bottom: 2rem;">NBI Clearance Requirements</h1>
+                        
+                        <div class="content-section">
+                            <h3>General Requirements for All Applicants</h3>
+                            <p>These basic requirements apply to everyone applying for NBI Clearance:</p>
+                            <ul>
+                                <li><strong>Valid Government-Issued ID:</strong> Original document to present at NBI office. Accepted IDs include passport, driver's license, PRC ID, civil service commission ID, or similar government documents.</li>
+                                <li><strong>Clear Fingerprints:</strong> Your fingerprints will be taken and verified against NBI database. No special preparation needed.</li>
+                                <li><strong>Accurate Personal Information:</strong> Your full legal name exactly as it appears on your ID, correct date of birth, and current address.</li>
+                                <li><strong>Applicable Fees:</strong> Payment for application processing based on chosen processing speed.</li>
+                                <li><strong>Proof of Citizenship:</strong> Document proving Philippine citizenship or legal residency (birth certificate, passport, etc.)</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Requirements for First-Time Applicants</h3>
+                            <p>If this is your first time applying for NBI Clearance, you need:</p>
+                            <ul>
+                                <li><strong>Valid ID:</strong> Government-issued identification</li>
+                                <li><strong>Birth Certificate:</strong> Original or certified copy</li>
+                                <li><strong>Contact Information:</strong> Current phone number and email address</li>
+                                <li><strong>Address Proof:</strong> For address verification (not always required)</li>
+                                <li><strong>Application Fee:</strong> Standard, rush, or express processing fee</li>
+                                <li><strong>Scanned Documents:</strong> For online application (ID and photo)</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Requirements for Renewal Applicants</h3>
+                            <p>Renewing your clearance requires fewer documents:</p>
+                            <ul>
+                                <li><strong>Valid ID:</strong> Current government-issued ID</li>
+                                <li><strong>Previous Clearance:</strong> Original or certified copy of your previous NBI Clearance (recommended but not always required)</li>
+                                <li><strong>Application Reference Number:</strong> From your previous application (if available)</li>
+                                <li><strong>Renewal Fee:</strong> Usually slightly lower than new application</li>
+                                <li><strong>Updated Information:</strong> Any changes in personal information since last clearance</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Requirements for OFWs (Overseas Filipino Workers)</h3>
+                            <p>If you're working abroad and need NBI Clearance:</p>
+                            <ul>
+                                <li><strong>Valid Passport:</strong> Current, unexpired passport</li>
+                                <li><strong>Employment Contract:</strong> Proof of employment abroad</li>
+                                <li><strong>OFW ID:</strong> If you have one from OFW registration</li>
+                                <li><strong>Authorization Letter:</strong> If applying through someone else on your behalf</li>
+                                <li><strong>Contact Information:</strong> Address where you can be reached abroad</li>
+                                <li><strong>Processing Fee:</strong> May include additional costs for international handling</li>
+                            </ul>
+                            <p>OFWs can apply online and have their clearance mailed to them or collected through the embassy.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Requirements for Students</h3>
+                            <p>If you're applying for NBI Clearance for educational purposes:</p>
+                            <ul>
+                                <li><strong>Valid ID:</strong> School ID or government-issued ID</li>
+                                <li><strong>School Enrollment Certificate:</strong> Current enrollment document from your school</li>
+                                <li><strong>Parent/Guardian Consent:</strong> If you're a minor (below 18)</li>
+                                <li><strong>Proof of Relationship:</strong> Birth certificate if parent/guardian is consenting</li>
+                                <li><strong>School Official Letter:</strong> Specifying why clearance is needed</li>
+                                <li><strong>Student ID:</strong> Valid school identification</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Valid Identification Documents</h3>
+                            <p>The following government-issued IDs are accepted by NBI:</p>
+                            <ul>
+                                <li><strong>Passport:</strong> Philippine passport (valid)</li>
+                                <li><strong>Driver's License:</strong> Land Transportation Office (LTO) license</li>
+                                <li><strong>PRC ID:</strong> Professional Regulation Commission ID</li>
+                                <li><strong>Civil Service Commission ID:</strong> CSC Identification card</li>
+                                <li><strong>GSIS/SSS Card:</strong> Social security identification</li>
+                                <li><strong>Voter's ID:</strong> Commission on Elections ID</li>
+                                <li><strong>BIR ID:</strong> Bureau of Internal Revenue ID</li>
+                                <li><strong>Military ID:</strong> Armed Forces identification</li>
+                                <li><strong>Police ID:</strong> Philippine National Police ID</li>
+                                <li><strong>OFW ID:</strong> Overseas Filipino Worker ID</li>
+                            </ul>
+                            <p>Your ID must be valid (not expired) at the time of application.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Document Specifications</h3>
+                            
+                            <h4 style="margin-top: 1.5rem;">For Online Applications</h4>
+                            <ul>
+                                <li><strong>Format:</strong> JPG, PNG, or PDF</li>
+                                <li><strong>File Size:</strong> Maximum 5MB per document</li>
+                                <li><strong>Quality:</strong> Clear, legible, well-scanned documents</li>
+                                <li><strong>ID Scan:</strong> Both front and back if required</li>
+                                <li><strong>Photograph:</strong> 4x6 inches or 2x2 inches, clear face shot</li>
+                            </ul>
+                            
+                            <h4 style="margin-top: 1.5rem;">For Walk-in Applications</h4>
+                            <ul>
+                                <li><strong>Original Documents:</strong> Bring originals whenever possible</li>
+                                <li><strong>Certified Copies:</strong> Acceptable for supporting documents</li>
+                                <li><strong>Clear Copies:</strong> Photocopies must be legible</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>What NOT to Submit</h3>
+                            <ul>
+                                <li>Blurry, poorly scanned, or illegible documents</li>
+                                <li>Expired ID (though used for reference)</li>
+                                <li>Forged or altered documents</li>
+                                <li>Documents in foreign languages without translation</li>
+                                <li>Oversized or undersized photographs</li>
+                                <li>Incomplete or unsigned documents (where signature required)</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Special Requirements</h3>
+                            
+                            <h4 style="margin-top: 1.5rem;">If Your Name Has Changed (Due to Marriage)</h4>
+                            <ul>
+                                <li>Marriage certificate (original or certified copy)</li>
+                                <li>ID in new name</li>
+                                <li>Reference to previous ID used before marriage</li>
+                            </ul>
+                            
+                            <h4 style="margin-top: 1.5rem;">If You Have Negative Records (Previous Issues)</h4>
+                            <ul>
+                                <li>Court order dismissing charges or acquittal document</li>
+                                <li>Certificate of rehabilitation (if applicable)</li>
+                                <li>Proof of sentence completion (if applicable)</li>
+                                <li>Appeal results (if case was appealed)</li>
+                            </ul>
+                            
+                            <h4 style="margin-top: 1.5rem;">If Applying Through an Agent</h4>
+                            <ul>
+                                <li>Special power of attorney (notarized)</li>
+                                <li>Agent's valid ID and contact information</li>
+                                <li>Authorization letter from applicant</li>
+                                <li>Agent's receipt of payment</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Common Documentation Mistakes to Avoid</h3>
+                            <ul>
+                                <li><strong>Wrong Spelling:</strong> Ensure your name matches exactly with your ID</li>
+                                <li><strong>Using Nicknames:</strong> Always use your legal name</li>
+                                <li><strong>Poor Document Quality:</strong> Upload clear, legible documents</li>
+                                <li><strong>Expired ID:</strong> Use a valid ID (though you can reference old ID if name changed)</li>
+                                <li><strong>Missing Information:</strong> Fill in all required fields</li>
+                                <li><strong>Illegible Scans:</strong> Make sure scanned documents are readable</li>
+                                <li><strong>Wrong Document Type:</strong> Ensure you're submitting the correct supporting documents</li>
+                                <li><strong>Inconsistent Information:</strong> Ensure all documents match in spelling and dates</li>
+                            </ul>
+                        </div>
+
+                        <div class="section" style="background: linear-gradient(135deg, var(--primary), var(--accent));">
+                            <div class="container" style="color: var(--secondary); text-align: center;">
+                                <h2 style="font-size: 2rem; margin-bottom: 1rem; color: var(--secondary);">Ready to Prepare Your Documents?</h2>
+                                <p style="margin-bottom: 1.5rem; opacity: 0.95;">Gather your requirements and start your application</p>
+                                <button class="btn-primary" onclick="externalRedirect()">Begin Application</button>
+                            </div>
+                        </div>
+
+                        <div class="disclaimer">
+                            <strong>Important Disclaimer:</strong> This website is an independent educational and informational resource about NBI Clearance procedures. It is not affiliated with, endorsed by, sponsored by, or officially connected with the National Bureau of Investigation (NBI) or the Government of the Philippines.
+                        </div>
+                    </div>
+                </section>
+            `;
+            return div;
+        }
+
+        function feespage() {
+            const div = document.createElement('div');
+            div.innerHTML = `
+                <section class="section">
+                    <div class="container">
+                        <div class="breadcrumb">
+                            <span onclick="navigate('/')">Home</span>
+                            <span class="separator">/</span>
+                            <span>Fees</span>
+                        </div>
+                        <h1 style="font-size: 2.5rem; color: var(--heading); margin-bottom: 2rem;">NBI Clearance Fees & Payment Options</h1>
+                        
+                        <div class="content-section">
+                            <h3>Fee Structure</h3>
+                            <p>NBI Clearance fees vary based on the type of application and processing speed. Here's a comprehensive breakdown:</p>
+                        </div>
+
+                        <div style="background: var(--card); border-radius: 10px; overflow: hidden; margin: 2rem 0; border: 1px solid var(--border);">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Application Type</th>
+                                        <th>Standard (2-5 days)</th>
+                                        <th>Rush (24 hours)</th>
+                                        <th>Express (1-2 hours)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>First-Time Application</strong></td>
+                                        <td>₱115-150</td>
+                                        <td>₱300-400</td>
+                                        <td>₱500-600</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Renewal</strong></td>
+                                        <td>₱115-150</td>
+                                        <td>₱300-400</td>
+                                        <td>₱500-600</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Replacement/Duplicate</strong></td>
+                                        <td>₱150-200</td>
+                                        <td>₱350-450</td>
+                                        <td>₱550-650</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>OFW Processing</strong></td>
+                                        <td>₱150-200</td>
+                                        <td>₱400-500</td>
+                                        <td>N/A</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Standard Processing (2-5 Working Days)</h3>
+                            <p><strong>Cost:</strong> ₱115-150</p>
+                            <p>This is the most economical option suitable for most applicants. Processing takes 2-5 working days, which is acceptable for most purposes. Choose this if you have time and want to minimize costs.</p>
+                            <p><strong>Best For:</strong> Students, employment applications with advance notice, travel planning with time buffer, and cost-conscious applicants.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Rush Processing (24 Hours)</h3>
+                            <p><strong>Cost:</strong> ₱300-400</p>
+                            <p>Significantly faster processing with results in just 24 hours. Ideal when you need your clearance urgently but still need a bit of time. Premium option suitable for time-sensitive situations.</p>
+                            <p><strong>Best For:</strong> Last-minute job opportunities, urgent visa applications, unexpected employment offers, and immediate travel needs.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Express Processing (1-2 Hours)</h3>
+                            <p><strong>Cost:</strong> ₱500-600+</p>
+                            <p>The fastest option available, with clearance ready in 1-2 hours. Premium pricing for maximum urgency. Only available at selected major NBI offices.</p>
+                            <p><strong>Best For:</strong> Emergency situations, urgent visa interviews, same-day travel, and critical employment interviews.</p>
+                            <p><strong>Note:</strong> Express processing may not be available at all NBI offices. Check availability in your area.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Additional Fees and Charges</h3>
+                            <ul>
+                                <li><strong>Mailed Clearance (OFW):</strong> Additional ₱50-100 for postal delivery</li>
+                                <li><strong>Multiple Copies:</strong> ₱50-75 per additional copy</li>
+                                <li><strong>International Mailing:</strong> ₱200-500+ depending on destination</li>
+                                <li><strong>Agent Processing:</strong> May include agent fees (verify separately)</li>
+                                <li><strong>Late Rescheduling:</strong> May have additional fees (check policy)</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Payment Methods</h3>
+                            
+                            <h4 style="margin-top: 1.5rem;">Online Payment Options</h4>
+                            <ul>
+                                <li><strong>Credit Card:</strong> Visa, Mastercard, American Express</li>
+                                <li><strong>Debit Card:</strong> Most major debit cards accepted</li>
+                                <li><strong>Online Banking:</strong> Direct bank transfer</li>
+                                <li><strong>E-wallets:</strong> GCash, PayMaya, Paytoo, and other registered e-wallets</li>
+                                <li><strong>Installment Plans:</strong> Some payment providers offer installment options</li>
+                            </ul>
+                            
+                            <h4 style="margin-top: 1.5rem;">Payment at NBI Office</h4>
+                            <ul>
+                                <li><strong>Cash Payment:</strong> Accepted at all NBI offices</li>
+                                <li><strong>Card Payment:</strong> Available at most major NBI offices</li>
+                                <li><strong>Bank Transfer:</strong> Accepted for large amounts</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Payment Safety and Security</h3>
+                            <p>When paying online for NBI Clearance:</p>
+                            <ul>
+                                <li>Always use the official NBI website</li>
+                                <li>Look for HTTPS and security lock icon in URL</li>
+                                <li>Never share personal banking information in emails</li>
+                                <li>Use official payment gateways only</li>
+                                <li>Save payment receipts for verification</li>
+                                <li>Beware of phishing websites with similar domain names</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Payment Confirmation and Receipts</h3>
+                            <p>After payment, you should receive:</p>
+                            <ul>
+                                <li><strong>Immediate Confirmation:</strong> Receipt number displayed on screen</li>
+                                <li><strong>Email Receipt:</strong> Detailed payment receipt via email</li>
+                                <li><strong>Transaction Reference:</strong> Unique reference number for tracking</li>
+                                <li><strong>Application Confirmation:</strong> Application acceptance confirmation</li>
+                                <li><strong>Appointment Confirmation:</strong> Appointment details if booking was part of payment</li>
+                            </ul>
+                            <p>Keep all receipts and confirmations for your records.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>What If Payment Fails?</h3>
+                            <ul>
+                                <li><strong>Check Payment Status:</strong> Log into your account to verify payment status</li>
+                                <li><strong>Retry Payment:</strong> You can attempt payment again with different payment method</li>
+                                <li><strong>Contact Support:</strong> If payment was deducted but not processed, contact NBI support</li>
+                                <li><strong>Bank Issues:</strong> If your bank declined, contact your bank to authorize transaction</li>
+                                <li><strong>Payment Dispute:</strong> File dispute with your bank if unauthorized charges appear</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Refund Policy</h3>
+                            <p>Regarding refunds for NBI Clearance:</p>
+                            <ul>
+                                <li><strong>Non-Refundable:</strong> Application fees are generally non-refundable</li>
+                                <li><strong>Cancellation:</strong> Cancelling your application forfeits the fee</li>
+                                <li><strong>Failed Applications:</strong> If you're rejected, fees are not refunded</li>
+                                <li><strong>Payment Errors:</strong> Duplicate or erroneous payments may be refundable</li>
+                                <li><strong>Refund Process:</strong> Refunds typically take 5-10 business days to process</li>
+                            </ul>
+                            <p>Contact NBI support for specific refund situations.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Fee Updates and Changes</h3>
+                            <p>NBI fees are subject to change. The Government usually adjusts fees annually or when needed:</p>
+                            <ul>
+                                <li>Fee increases are announced in advance</li>
+                                <li>New rates typically take effect on specified date</li>
+                                <li>Check official NBI website for latest fees</li>
+                                <li>Applications submitted under old fee structure are processed at that rate</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Tips for Payment</h3>
+                            <ul>
+                                <li>Pay as soon as you finish registration to secure appointment slots</li>
+                                <li>Save all receipts and confirmation emails</li>
+                                <li>Use secure internet connection for payment</li>
+                                <li>Choose rush or express only if you truly need it</li>
+                                <li>Compare total costs including any additional fees</li>
+                                <li>Contact customer service if you have payment issues</li>
+                            </ul>
+                        </div>
+
+                        <div class="section" style="background: linear-gradient(135deg, var(--primary), var(--accent));">
+                            <div class="container" style="color: var(--secondary); text-align: center;">
+                                <h2 style="font-size: 2rem; margin-bottom: 1rem; color: var(--secondary);">Ready to Pay and Apply?</h2>
+                                <p style="margin-bottom: 1.5rem; opacity: 0.95;">Proceed with your NBI Clearance application today</p>
+                                <button class="btn-primary" onclick="externalRedirect()">Pay and Apply</button>
+                            </div>
+                        </div>
+
+                        <div class="disclaimer">
+                            <strong>Important Disclaimer:</strong> This website is an independent educational and informational resource about NBI Clearance procedures. Fees mentioned are approximate and subject to change. Always verify current fees on the official NBI website before making payment. This website is not affiliated with, endorsed by, sponsored by, or officially connected with the National Bureau of Investigation (NBI) or the Government of the Philippines.
+                        </div>
+                    </div>
+                </section>
+            `;
+            return div;
+        }
+
+        function faqpage() {
+            const div = document.createElement('div');
+            div.innerHTML = `
+                <section class="section">
+                    <div class="container">
+                        <div class="breadcrumb">
+                            <span onclick="navigate('/')">Home</span>
+                            <span class="separator">/</span>
+                            <span>FAQ</span>
+                        </div>
+                        <h1 style="font-size: 2.5rem; color: var(--heading); margin-bottom: 2rem;">Frequently Asked Questions</h1>
+                        
+                        <div class="content-section">
+                            <h3>General Questions</h3>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>What is NBI Clearance?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">NBI Clearance is an official document issued by the National Bureau of Investigation confirming that an individual has no criminal record. It's required for employment, education, travel, and other official purposes.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>How long is NBI Clearance valid?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">NBI Clearance is valid for three (3) years from the date of issuance. After this period, you must renew your clearance if you still need it.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>Can I apply for NBI Clearance online?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">Yes, NBI Clearance can be applied for online through the official NBI website. You can register, pay, and book an appointment online, then visit the NBI office for biometric collection.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>What documents do I need for NBI Clearance?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">You need a valid government-issued ID (passport, driver's license, etc.), personal information, contact details, and payment. Additional documents may be required based on your application type.</div>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Processing and Timeline Questions</h3>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>How long does NBI Clearance processing take?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">Processing time depends on the type chosen: Standard (2-5 working days), Rush (24 hours), or Express (1-2 hours). Processing time starts after you provide biometric data at the NBI office.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>Can I cancel my application after paying?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">Yes, but fees are generally non-refundable. You can cancel through your online account at least 24 hours before your appointment. Contact NBI support for specific circumstances.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>How can I track my application status?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">Log into your NBI online account to check your application status anytime. You'll also receive email and SMS updates at each processing stage.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>What if my processing time is delayed?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">If processing exceeds the promised time, contact your nearest NBI office. Delays can occur due to system issues, database checks, or high volume. You may be entitled to a refund or discount.</div>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Fees and Payment Questions</h3>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>How much does NBI Clearance cost?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">Basic NBI Clearance costs approximately ₱115-150 for standard processing, ₱300-400 for rush, and ₱500-600 for express. Fees may vary by location and are subject to change.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>Can I pay online?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">Yes, you can pay through credit card, debit card, online banking, or e-wallets (GCash, PayMaya, etc.) during online registration. You can also pay cash at the NBI office.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>Is the fee refundable?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">Application fees are generally non-refundable. However, if there's a payment error or system failure where you were charged but not processed, contact NBI support for refund assistance.</div>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Renewal Questions</h3>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>How do I renew my NBI Clearance?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">Go to the NBI website, select "Renewal" as your application type, update your information, upload documents, book an appointment, and pay the fee. The process is similar to initial application but faster.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>When should I renew my clearance?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">Start renewal 1-2 months before your clearance expires. You can renew up to 6 months before expiration. Renewing after expiration is possible but not recommended.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>Is renewal cheaper than initial application?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">Renewal fees are typically the same as new application fees, though some offices may offer slight discounts. Processing is faster for renewals though.</div>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Application and Eligibility Questions</h3>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>Can I apply if I have a criminal record?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">If your case was dismissed or you were acquitted, you may be eligible. You'll need to provide court documents proving case dismissal. Consult with a legal expert for your specific situation.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>Can OFWs apply for NBI Clearance?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">Yes, OFWs can apply online. They can have the clearance mailed to them or collected through Philippine embassies. Some additional documentation may be required.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>Can minors apply for NBI Clearance?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">Yes, minors (below 18) can apply with parental or guardian consent. The parent/guardian must be present during the NBI office visit and provide consent documents.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>Can someone apply on my behalf?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">Yes, you can authorize an agent through a Special Power of Attorney. However, biometric data (fingerprints) must be provided by the applicant in person at the NBI office.</div>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Technical and Support Questions</h3>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>What if I forgot my application reference number?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">Log into your NBI online account to retrieve your reference number. Check your confirmation email or SMS. If still unable to find it, contact NBI customer support.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>What if my document upload failed?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">Check that your file is less than 5MB and in JPG, PNG, or PDF format. Ensure your document is clear and legible. Try uploading again or use a different browser.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>How do I change my appointment?</span>
+                                <span class="faq-toggle">▼</span>
+                            </div>
+                            <div class="faq-answer">Log into your account, go to "Manage Appointments," select your appointment, and click "Reschedule." Choose a new date and time. Rescheduling must be done at least 24 hours before your appointment.</div>
+                        </div>
+
+                        <div class="section" style="background: linear-gradient(135deg, var(--primary), var(--accent));">
+                            <div class="container" style="color: var(--secondary); text-align: center;">
+                                <h2 style="font-size: 2rem; margin-bottom: 1rem; color: var(--secondary);">Didn't Find Your Answer?</h2>
+                                <p style="margin-bottom: 1.5rem; opacity: 0.95;">Contact our support team or visit the official NBI website</p>
+                                <button class="btn-primary" onclick="navigate('/contact/')">Contact Support</button>
+                            </div>
+                        </div>
+
+                        <div class="disclaimer">
+                            <strong>Important Disclaimer:</strong> This website is an independent educational and informational resource about NBI Clearance procedures. It is not affiliated with, endorsed by, sponsored by, or officially connected with the National Bureau of Investigation (NBI) or the Government of the Philippines. For official information, please visit the official NBI website.
+                        </div>
+                    </div>
+                </section>
+            `;
+            return div;
+        }
+
+        function blogpage() {
+            const div = document.createElement('div');
+            div.innerHTML = `
+                <section class="section">
+                    <div class="container">
+                        <div class="breadcrumb">
+                            <span onclick="navigate('/')">Home</span>
+                            <span class="separator">/</span>
+                            <span>Blog</span>
+                        </div>
+                        <h1 style="font-size: 2.5rem; color: var(--heading); margin-bottom: 2rem;">Latest Articles & Guides</h1>
+                        
+                        <div class="cards-grid">
+                            <div class="card" style="cursor: pointer;">
+                                <div class="card-icon">📚</div>
+                                <h3 class="card-title">Complete NBI Clearance Guide for 2024</h3>
+                                <p class="card-text">Everything you need to know about NBI Clearance in one comprehensive guide. Learn about requirements, processes, fees, and tips for successful application.</p>
+                                <a href="#" class="card-link">Read Article →</a>
+                            </div>
+                            <div class="card" style="cursor: pointer;">
+                                <div class="card-icon">🖥️</div>
+                                <h3 class="card-title">Online Registration Tutorial: Step-by-Step</h3>
+                                <p class="card-text">Master the online registration process with our detailed tutorial. Screenshots and explanations for each step to ensure you get it right the first time.</p>
+                                <a href="#" class="card-link">Read Article →</a>
+                            </div>
+                            <div class="card" style="cursor: pointer;">
+                                <div class="card-icon">⏱️</div>
+                                <h3 class="card-title">Processing Time & What to Expect</h3>
+                                <p class="card-text">Understanding NBI Clearance processing times. Compare standard, rush, and express options to find what works best for your timeline.</p>
+                                <a href="#" class="card-link">Read Article →</a>
+                            </div>
+                            <div class="card" style="cursor: pointer;">
+                                <div class="card-icon">✈️</div>
+                                <h3 class="card-title">OFW Guide: Getting NBI Clearance Abroad</h3>
+                                <p class="card-text">Special guide for overseas Filipino workers. Learn how to apply, renew, and obtain NBI Clearance while working abroad with all tips and requirements.</p>
+                                <a href="#" class="card-link">Read Article →</a>
+                            </div>
+                            <div class="card" style="cursor: pointer;">
+                                <div class="card-icon">🎓</div>
+                                <h3 class="card-title">Student Requirements: What You Need to Know</h3>
+                                <p class="card-text">Everything students need for NBI Clearance. Specific requirements for scholarships, international exchanges, and student travel documentation.</p>
+                                <a href="#" class="card-link">Read Article →</a>
+                            </div>
+                            <div class="card" style="cursor: pointer;">
+                                <div class="card-icon">🔄</div>
+                                <h3 class="card-title">Renewal Made Easy: Complete Walkthrough</h3>
+                                <p class="card-text">Renew your NBI Clearance without stress. Simplified process, required documents, and timeline for successful renewal before expiration.</p>
+                                <a href="#" class="card-link">Read Article →</a>
+                            </div>
+                            <div class="card" style="cursor: pointer;">
+                                <div class="card-icon">⚠️</div>
+                                <h3 class="card-title">Common Mistakes & How to Avoid Them</h3>
+                                <p class="card-text">Learn from others' mistakes. Common application errors that cause delays or rejections and simple tips to avoid them in your application.</p>
+                                <a href="#" class="card-link">Read Article →</a>
+                            </div>
+                            <div class="card" style="cursor: pointer;">
+                                <div class="card-icon">💳</div>
+                                <h3 class="card-title">Payment Methods & Fee Breakdown</h3>
+                                <p class="card-text">Complete guide to NBI Clearance fees and payment options. Understanding costs, payment methods, and finding the best option for your budget.</p>
+                                <a href="#" class="card-link">Read Article →</a>
+                            </div>
+                            <div class="card" style="cursor: pointer;">
+                                <div class="card-icon">🏛️</div>
+                                <h3 class="card-title">NBI Office Locations & Operating Hours</h3>
+                                <p class="card-text">Complete directory of NBI offices nationwide. Find locations, operating hours, contact details, and services available at each branch.</p>
+                                <a href="#" class="card-link">Read Article →</a>
+                            </div>
+                        </div>
+
+                        <div class="section" style="background: linear-gradient(135deg, var(--primary), var(--accent));">
+                            <div class="container" style="color: var(--secondary); text-align: center;">
+                                <h2 style="font-size: 2rem; margin-bottom: 1rem; color: var(--secondary);">Ready to Apply?</h2>
+                                <p style="margin-bottom: 1.5rem; opacity: 0.95;">Start your NBI Clearance application today with our guides</p>
+                                <button class="btn-primary" onclick="externalRedirect()">Apply Now</button>
+                            </div>
+                        </div>
+
+                        <div class="disclaimer">
+                            <strong>Important Disclaimer:</strong> This website is an independent educational and informational resource about NBI Clearance procedures. It is not affiliated with, endorsed by, sponsored by, or officially connected with the National Bureau of Investigation (NBI) or the Government of the Philippines.
+                        </div>
+                    </div>
+                </section>
+            `;
+            return div;
+        }
+
+        function contactpage() {
+            const div = document.createElement('div');
+            div.innerHTML = `
+                <section class="section">
+                    <div class="container">
+                        <div class="breadcrumb">
+                            <span onclick="navigate('/')">Home</span>
+                            <span class="separator">/</span>
+                            <span>Contact</span>
+                        </div>
+                        <h1 style="font-size: 2.5rem; color: var(--heading); margin-bottom: 2rem;">Contact Us</h1>
+                        
+                        <div class="content-section">
+                            <h3>Get in Touch</h3>
+                            <p>Have questions about NBI Clearance? We're here to help! While we provide comprehensive guides, for official matters please contact the National Bureau of Investigation directly.</p>
+                        </div>
+
+                        <div class="cards-grid">
+                            <div class="card">
+                                <div class="card-icon">📧</div>
+                                <h3 class="card-title">Email Support</h3>
+                                <p class="card-text">For general inquiries and questions about our guides, email us at info@nbiclearance-guide.com and we'll respond within 24 hours.</p>
+                            </div>
+                            <div class="card">
+                                <div class="card-icon">📞</div>
+                                <h3 class="card-title">NBI Office Contact</h3>
+                                <p class="card-text">For official NBI matters, contact your nearest NBI office or call the NBI headquarters at (02) 8525-1400 (Metro Manila).</p>
+                            </div>
+                            <div class="card">
+                                <div class="card-icon">🌐</div>
+                                <h3 class="card-title">Official NBI Website</h3>
+                                <p class="card-text">Visit www.nbi.gov.ph for official information, online services, and to verify your NBI Clearance status.</p>
+                            </div>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>NBI Headquarters (Manila)</h3>
+                            <ul>
+                                <li><strong>Address:</strong> National Bureau of Investigation, Camp Crame, Quezon City, Philippines</li>
+                                <li><strong>Phone:</strong> (02) 8525-1400 / (02) 8525-1499</li>
+                                <li><strong>Website:</strong> www.nbi.gov.ph</li>
+                                <li><strong>Operating Hours:</strong> Monday to Friday, 8:00 AM - 5:00 PM</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Contact Form</h3>
+                            <form style="display: grid; gap: 1rem;">
+                                <input type="text" placeholder="Your Name" required style="padding: 0.75rem; border: 1px solid var(--border); border-radius: 6px; font-size: 1rem;">
+                                <input type="email" placeholder="Your Email" required style="padding: 0.75rem; border: 1px solid var(--border); border-radius: 6px; font-size: 1rem;">
+                                <input type="tel" placeholder="Your Phone (Optional)" style="padding: 0.75rem; border: 1px solid var(--border); border-radius: 6px; font-size: 1rem;">
+                                <select style="padding: 0.75rem; border: 1px solid var(--border); border-radius: 6px; font-size: 1rem;">
+                                    <option>Select Subject</option>
+                                    <option>General Inquiry</option>
+                                    <option>Technical Issue</option>
+                                    <option>Feedback</option>
+                                    <option>Other</option>
+                                </select>
+                                <textarea placeholder="Your Message" rows="5" required style="padding: 0.75rem; border: 1px solid var(--border); border-radius: 6px; font-size: 1rem; font-family: inherit; resize: vertical;"></textarea>
+                                <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                            </form>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>Frequently Contacted NBI Offices</h3>
+                            <ul>
+                                <li><strong>NBI Manila (Ermita):</strong> (02) 8525-1400</li>
+                                <li><strong>NBI Quezon City:</strong> (02) 8920-5244</li>
+                                <li><strong>NBI Makati:</strong> (02) 8844-5289</li>
+                                <li><strong>NBI Cebu:</strong> (032) 230-2344</li>
+                                <li><strong>NBI Davao:</strong> (082) 221-2254</li>
+                                <li><strong>NBI Cagayan de Oro:</strong> (088) 858-7321</li>
+                                <li><strong>NBI Bacolod:</strong> (034) 435-7222</li>
+                                <li><strong>NBI Iloilo:</strong> (033) 320-5556</li>
+                            </ul>
+                            <p>For other branches nationwide, visit www.nbi.gov.ph or call the headquarters.</p>
+                        </div>
+
+                        <div class="section" style="background: linear-gradient(135deg, var(--primary), var(--accent));">
+                            <div class="container" style="color: var(--secondary); text-align: center;">
+                                <h2 style="font-size: 2rem; margin-bottom: 1rem; color: var(--secondary);">Need Help with Your Application?</h2>
+                                <p style="margin-bottom: 1.5rem; opacity: 0.95;">Start your NBI Clearance application process today</p>
+                                <button class="btn-primary" onclick="externalRedirect()">Apply Now</button>
+                            </div>
+                        </div>
+
+                        <div class="disclaimer">
+                            <strong>Important Disclaimer:</strong> This website is an independent educational and informational resource about NBI Clearance procedures. It is not affiliated with, endorsed by, sponsored by, or officially connected with the National Bureau of Investigation (NBI) or the Government of the Philippines. Contact information for NBI offices is provided for reference. Always verify current contact details on the official NBI website.
+                        </div>
+                    </div>
+                </section>
+            `;
+            return div;
+        }
+
+        function privacypage() {
+            const div = document.createElement('div');
+            div.innerHTML = `
+                <section class="section">
+                    <div class="container">
+                        <div class="breadcrumb">
+                            <span onclick="navigate('/')">Home</span>
+                            <span class="separator">/</span>
+                            <span>Privacy Policy</span>
+                        </div>
+                        <h1 style="font-size: 2.5rem; color: var(--heading); margin-bottom: 2rem;">Privacy Policy</h1>
+                        
+                        <div class="content-section">
+                            <h3>1. Introduction</h3>
+                            <p>This Privacy Policy outlines how NBI Clearance Online ("we," "our," or "us") collects, uses, discloses, and safeguards your information when you visit our website. Please read this privacy policy carefully to understand our practices regarding your personal data.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>2. Information We Collect</h3>
+                            <p>We may collect information about you in a variety of ways:</p>
+                            <ul>
+                                <li><strong>Information You Provide:</strong> Name, email address, phone number, and other details you provide when contacting us or subscribing to our newsletter</li>
+                                <li><strong>Automatic Information:</strong> IP address, browser type, pages visited, and time spent on our website through cookies and similar technologies</li>
+                                <li><strong>Third-Party Information:</strong> Information from analytics providers and advertising partners</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>3. How We Use Your Information</h3>
+                            <p>We use the information we collect to:</p>
+                            <ul>
+                                <li>Provide and improve our website and services</li>
+                                <li>Send you informational emails and newsletters (with your consent)</li>
+                                <li>Respond to your inquiries and support requests</li>
+                                <li>Analyze website usage and improve user experience</li>
+                                <li>Prevent fraudulent activities and ensure website security</li>
+                                <li>Comply with legal obligations</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>4. Disclosure of Your Information</h3>
+                            <p>We do not sell, trade, or otherwise transfer your personal information to third parties without your consent, except as described below:</p>
+                            <ul>
+                                <li><strong>Service Providers:</strong> We may share information with vendors who assist in our operations (hosting, email services, analytics)</li>
+                                <li><strong>Legal Requirements:</strong> We may disclose information when required by law or to protect our rights</li>
+                                <li><strong>Business Transfers:</strong> If our website is sold or merged, your information may be transferred</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>5. Data Security</h3>
+                            <p>We implement appropriate security measures to protect your personal information. However, no method of transmission over the internet is 100% secure, and we cannot guarantee absolute security.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>6. Cookies and Tracking</h3>
+                            <p>Our website uses cookies to enhance your browsing experience. You can control cookie settings through your browser preferences. Some features of the website may not function properly if cookies are disabled.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>7. Third-Party Links</h3>
+                            <p>Our website contains links to third-party websites. We are not responsible for the privacy practices of these external sites. We encourage you to review their privacy policies before providing personal information.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>8. Your Rights</h3>
+                            <p>Depending on your location, you may have rights regarding your personal information, including:</p>
+                            <ul>
+                                <li>Right to access your personal information</li>
+                                <li>Right to correct inaccurate information</li>
+                                <li>Right to delete your information</li>
+                                <li>Right to opt-out of marketing communications</li>
+                            </ul>
+                            <p>To exercise these rights, please contact us using the information provided in the Contact section.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>9. Contact Us</h3>
+                            <p>If you have questions about this Privacy Policy, please contact us at privacy@nbiclearance-guide.com</p>
+                        </div>
+
+                        <div class="disclaimer">
+                            <strong>Important Disclaimer:</strong> This privacy policy applies only to this website. For information about how the official NBI handles your data, please refer to the official NBI privacy policy on their website.
+                        </div>
+                    </div>
+                </section>
+            `;
+            return div;
+        }
+
+        function termspage() {
+            const div = document.createElement('div');
+            div.innerHTML = `
+                <section class="section">
+                    <div class="container">
+                        <div class="breadcrumb">
+                            <span onclick="navigate('/')">Home</span>
+                            <span class="separator">/</span>
+                            <span>Terms & Conditions</span>
+                        </div>
+                        <h1 style="font-size: 2.5rem; color: var(--heading); margin-bottom: 2rem;">Terms & Conditions</h1>
+                        
+                        <div class="content-section">
+                            <h3>1. Agreement to Terms</h3>
+                            <p>By accessing and using this website, you accept and agree to be bound by these Terms and Conditions. If you do not agree to abide by the above, please do not use this service.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>2. Use License</h3>
+                            <p>Permission is granted to temporarily download one copy of the materials (information or software) on our website for personal, non-commercial transitory viewing only. This is the grant of a license, not a transfer of title. Under this license you may not:</p>
+                            <ul>
+                                <li>Modify or copy the materials</li>
+                                <li>Use materials for any commercial purpose or for any public display</li>
+                                <li>Attempt to decompile or reverse engineer any software on the website</li>
+                                <li>Remove any copyright or other proprietary notations from the materials</li>
+                                <li>Transfer the materials to another person or "mirror" the materials on any other server</li>
+                                <li>Violate any applicable laws or regulations related to access to or use of the website</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>3. Disclaimer</h3>
+                            <p>The materials on our website are provided on an 'as is' basis. We make no warranties, expressed or implied, and hereby disclaim and negate all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>4. Limitations</h3>
+                            <p>In no event shall our website or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption) arising out of the use or inability to use the materials on our website, even if we or an authorized representative has been notified orally or in writing of the possibility of such damage.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>5. Accuracy of Materials</h3>
+                            <p>The materials appearing on our website could include technical, typographical, or photographic errors. We do not warrant that any of the materials on our website are accurate, complete, or current. We may make changes to the materials contained on our website at any time without notice. However, we do not make any commitment to update the materials.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>6. Links</h3>
+                            <p>We have not reviewed all of the sites linked to our website and are not responsible for the contents of any such linked site. The inclusion of any link does not imply endorsement by us of the site. Use of any such linked website is at the user's own risk.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>7. Modifications</h3>
+                            <p>We may revise these terms of service for our website at any time without notice. By using this website, you are agreeing to be bound by the then current version of these terms of service.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>8. Governing Law</h3>
+                            <p>These terms and conditions are governed by and construed in accordance with the laws of the Philippines, and you irrevocably submit to the exclusive jurisdiction of the courts in that location.</p>
+                        </div>
+
+                        <div class="disclaimer">
+                            <strong>Important Disclaimer:</strong> This website is an independent educational and informational resource about NBI Clearance procedures. It is not affiliated with, endorsed by, sponsored by, or officially connected with the National Bureau of Investigation (NBI) or the Government of the Philippines. Always verify official information through the official NBI website before making important decisions regarding NBI Clearance applications.
+                        </div>
+                    </div>
+                </section>
+            `;
+            return div;
+        }
+
+        // Initialize
+        window.addEventListener('DOMContentLoaded', () => {
+            const hash = window.location.hash.slice(1) || '/';
+            renderPage(hash);
+        });
+    </script>
+</body>
+</html>
